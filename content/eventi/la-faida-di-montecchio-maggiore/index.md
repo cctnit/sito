@@ -2,7 +2,7 @@
 title: "La Faida di Montecchio Maggiore"
 date: 2022-05-05T20:59:55+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "faida.jpg"
 summary: "A Montecchio Maggiore per la rievocazione storica ..."
 tags: ["eventi", "uscite nazionali"]

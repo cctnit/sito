@@ -2,7 +2,7 @@
 title: "I Mercatini di Natale in Germania"
 date: 2023-11-28T19:21:41+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "mercatiniNatale2023.jpg"
 summary: "In Germania per i mercatini di Natale"
 tags: ["eventi", "uscite internazionali"]

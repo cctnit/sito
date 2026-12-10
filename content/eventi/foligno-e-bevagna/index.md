@@ -2,7 +2,7 @@
 title: "Foligno e Bevagna"
 date: 2023-06-01T20:59:55+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "FolignoQuintana.jpg"
 summary: "A Foligno per la Giostra della Quintana e a Bevagna per immergerci nel Medio Evo ..."
 tags: ["eventi", "uscite nazionali"]

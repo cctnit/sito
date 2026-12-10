@@ -2,7 +2,7 @@
 title: "Zogo dell'Oca a Mirano"
 date: 2022-11-18T20:52:12+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "zogodeloca.jpg"
 summary: "La manifestazione nasce da una vecchia tradizione miranese che voleva si festeggiasse la chiusura ..."
 tags: ["eventi", "uscite nazionali"]

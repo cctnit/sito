@@ -2,7 +2,7 @@
 title: "Carnevale a Sauris"
 date: 2018-01-12T20:54:23+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "CarnevaleSauris.jpg"
 summary: "Il Carnevale di Sauris ha sicuramente origini antiche e ..."
 tags: ["eventi", "uscite nazionali"]

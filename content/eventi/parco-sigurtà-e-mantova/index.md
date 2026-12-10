@@ -2,7 +2,7 @@
 title: "Parco Sigurtà e Mantova"
 date: 2023-06-04T20:51:52+01:00
 draft: false
-omit_header_text: false
+omit_header_text: true
 featured_image: "mantova.jpg"
 summary: "Abbiamo visitato il Parco Sigurtà a Valeggio sul Mincio, i tesori di Mantova e ..."
 tags: ["eventi","uscite nazionali"]

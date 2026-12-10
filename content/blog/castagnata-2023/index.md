@@ -2,6 +2,7 @@
 title: "Castagnata 2023"
 date: 2023-10-18T18:28:55+01:00
 draft: false
+omit_header_text: true
 summary: "Programma della Castagnata 2023"
 featured_image: "Castagne.jpg"
 tags: ["comunicazioni"]

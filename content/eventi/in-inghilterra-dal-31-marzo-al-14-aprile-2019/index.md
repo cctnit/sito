@@ -2,7 +2,7 @@
 title: "In Inghilterra dal 31 marzo al 14 aprile 2019"
 date: 2019-03-05T20:43:48+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "Inghilterra.jpg"
 summary: "Come già anticipato nel nostro calendario stiamo organizzando"
 tags: ["eventi", "uscite internazionali"]

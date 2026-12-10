@@ -2,7 +2,7 @@
 title: "Carnevale a Fano"
 date: 2024-02-08T20:54:42+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "CarnevaleDiFano2024.jpg"
 summary: "Al Carnevale di Fano ..."
 tags: ["eventi", "uscite nazionali"]

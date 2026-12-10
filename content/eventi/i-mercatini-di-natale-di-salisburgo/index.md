@@ -2,7 +2,7 @@
 title: "I mercatini di Natale di Salisburgo"
 date: 2018-11-23T19:21:41+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "MercatiniNataleSalisburgo.webp"
 summary: "A Salisburgo per i Mercatini di Natale ..."
 tags: ["eventi", "uscite internazionali"]

@@ -2,7 +2,7 @@
 title: "Ciccioli in  piasa"
 date: 2023-03-07T20:51:52+01:00
 draft: false
-omit_header_text: false
+omit_header_text: true
 featured_image: "ciccioliinpiasa2023.jpg"
 summary: "A San Martino in Rio per assaggiare le specialità ..."
 tags: ["eventi","uscite nazionali"]

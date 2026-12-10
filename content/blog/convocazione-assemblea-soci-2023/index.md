@@ -2,7 +2,7 @@
 title: "Convocazione Assemblea Soci 2023"
 date: 2023-05-30T18:03:42+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "assembleaSoci.jpg"
 summary: "Convocazione Assemblea ordinaria dei Soci"
 tags: ["comunicazioni"]

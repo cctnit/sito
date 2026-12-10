@@ -2,7 +2,7 @@
 title: "Carnevale 2023 a Ptuj"
 date: 2023-02-25T20:51:52+01:00
 draft: false
-omit_header_text: false
+omit_header_text: true
 featured_image: "CarnevalePtuj.jpg"
 summary: "A Ptuj (Slo) per partecipare all'antico carnevale ..."
 tags: ["eventi","uscite internazionali"]

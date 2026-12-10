@@ -2,7 +2,7 @@
 title: "Assemblea Soci 2022"
 date: 2022-11-15T18:03:42+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "AssembleaSoci.jpg"
 summary: "Convocazione Assemblea ordinaria dei Soci"
 tags: ["eventi","comunicazioni"]

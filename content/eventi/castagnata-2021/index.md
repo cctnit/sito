@@ -2,6 +2,7 @@
 title: "Castagnata 2021"
 date: 2021-11-01T18:28:55+01:00
 draft: false
+omit_header_text: true
 summary: "Programma della Castagnata 2021"
 featured_image: "Castagne.jpg"
 tags: ["eventi"]

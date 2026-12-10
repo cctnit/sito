@@ -2,6 +2,7 @@
 title: "Castagnata 2024"
 date: 2024-11-05T18:28:55+01:00
 draft: false
+omit_header_text: true
 summary: "Programma della Castagnata 2024"
 featured_image: "Castagne.jpg"
 tags: ["eventi"]

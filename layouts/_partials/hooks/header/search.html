@@ -1,0 +1,11 @@
+
+        <button class="search-toggle pointer" data-toggle="search" aria-label="Search Toggle">
+            <i class="fas fa-search"></i>
+        </button>
+        <div class="search-block">
+            <div data-toggle="search-close">
+                <i class="fas fa-times text-primary"></i>
+        </div>
+        <form action="{{ `search`| relURL }}">
+            <input id="search-query" name="s" type="search" placeholder="Inserisci le parole e premi enter" class="tc" aria-label="search-query">
+        </form>

@@ -2,7 +2,7 @@
 title: "52a Fiera del Riso - Isola Della Scala (Verona)"
 date: 2018-02-09T20:49:22+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "FieraDelRiso.jpg"
 summary: "La Fiera del Riso è, da oltre mezzo secolo ..."
 tags: ["eventi", "uscite nazionali"]

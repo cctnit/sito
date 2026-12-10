@@ -2,7 +2,7 @@
 title: "Visita a Soncino"
 date: 2023-10-03T20:41:33+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "Soncino.jpg"
 summary: "Da sabato 08 a domenica 8 ottobre visita a Soncino ..."
 tags: ["eventi", "uscite nazionali"]

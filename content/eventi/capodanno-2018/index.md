@@ -2,7 +2,7 @@
 title: "Capodanno 2018"
 date: 2017-12-14T20:55:03+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "StradaDelleFiabe.jpg"
 summary: "Per il periodo delle vacanze natalizie proponiamo ..."
 tags: ["eventi", "uscite internazionali"]

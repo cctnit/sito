@@ -2,7 +2,7 @@
 title: "Assemblea Soci 2021"
 date: 2021-09-01T18:03:42+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "AssembleaSoci.jpg"
 summary: "Considerato la persistente situazione attuale, per cui a causa della pandemia ..."
 tags: ["eventi"]

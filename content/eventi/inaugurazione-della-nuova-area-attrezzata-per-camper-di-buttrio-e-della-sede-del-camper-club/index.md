@@ -2,6 +2,7 @@
 title: "Inaugurazione della nuova Area Attrezzata per Camper di Buttrio e della Sede del Camper Club"
 date: 2018-04-15T20:53:01+01:00
 draft: false
+omit_header_text: true
 
 featured_image: "InaugurazioneAreaAttrezzataButtrio.jpg"
 summary: "Sabato 05 maggio dalle ore 15.00 : ritrovo presso la nuova area di sosta/camper ..."

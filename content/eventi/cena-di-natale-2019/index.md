@@ -2,7 +2,7 @@
 title: "Cena Di Natale 2019"
 date: 2019-11-19T19:09:41+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "pranzo-e-cena-di-natale.jpg"
 summary: "Cena di Natale"
 

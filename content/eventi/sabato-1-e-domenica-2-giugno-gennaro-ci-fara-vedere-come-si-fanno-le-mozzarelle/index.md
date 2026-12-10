@@ -2,7 +2,7 @@
 title: "Sabato 1 e Domenica 2 Giugno Gennaro ci farà vedere come si fanno le mozzarelle"
 date: 2019-05-18T20:42:59+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "Mozzarella.jpg"
 summary: "Andremo a vedere come si fa la ..."
 tags: ["eventi", "uscite nazionali"]

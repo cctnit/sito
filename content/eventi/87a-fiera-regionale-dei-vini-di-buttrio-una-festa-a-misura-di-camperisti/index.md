@@ -2,7 +2,7 @@
 title: "87a Fiera Regionale dei Vini di Buttrio - Una Festa a misura di camperisti"
 date: 2019-05-30T20:42:29+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "FieraViniButtrio.jpg"
 summary: "La Fiera Regionale dei Vini di Buttrio si apre al turismo en plein air ..."
 tags: ["eventi"]

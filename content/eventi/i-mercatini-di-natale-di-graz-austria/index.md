@@ -2,7 +2,7 @@
 title: "I Mercatini di Natale di Graz (Austria)"
 date: 2019-10-23T19:21:41+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "MercatiniNataleGraz.jpg"
 summary: "A Graz per i mercatini di Natale"
 tags: ["eventi", "uscite internazionali"]

@@ -2,7 +2,7 @@
 title: "Il Palio degli Ochi"
 date: 2018-05-16T20:52:12+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "PalioOchi.jpg"
 summary: "Taverne, mercati, antichi mestieri e spettacoli a corte, ..."
 tags: ["eventi", "uscite nazionali"]

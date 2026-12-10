@@ -2,7 +2,7 @@
 title: "Festa dell'olio ad Illasi (Verona)"
 date: 2017-10-06T20:57:06+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "Illasi.jpg"
 summary: "Alla Festa dell'Olio ad Illasi con degustazioni ..."
 tags: ["eventi", "uscite nazionali"]

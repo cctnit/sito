@@ -2,6 +2,7 @@
 title: "Assemblea Soci 2020"
 date: 2020-06-10T18:28:55+01:00
 draft: false
+omit_header_text: true
 summary: "Assemblea Soci 2020"
 featured_image: "AssembleaSoci.jpg"
 tags: ["eventi"]

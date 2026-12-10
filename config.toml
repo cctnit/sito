@@ -17,101 +17,99 @@ enableRobotsTXT = false
 [outputs]
 home = ["HTML", "RSS", "JSON"]
 
-[menu]
-  [[menu.main]]
+[menus]
+  [[menus.main]]
     name = "Home"
     url = "/"
-    weight = 1
-  [[menu.main]]
+    weight = 10
+  [[menus.main]]
     identifier = "chisiamo"
     name = "Chi Siamo"
     url = "/chi-siamo/"
-    weight = 2
+    weight = 20
     haschildren = true
-    [[menu.main]]
+    [[menus.main]]
        parent = "chisiamo"
        name = "Link Amici"
        url = "/chi-siamo/link-amici"
-       weight = 1
-  [[menu.main]]
+       weight = 10
+  [[menus.main]]
     name = "Eventi"
     url = "/eventi/"
-    weight = 3
-  [[menu.main]]
+    weight = 30
+  [[menus.main]]
     name = "I Nostri Viaggi"
     url = "/i-nostri-viaggi/"
-    weight = 4
-  [[menu.main]]
+    weight = 40
+  [[menus.main]]
     identifier = "photogallery"
     name = "Photo Gallery"
     url = "/gallery/"
-    weight = 5
+    weight = 50
     haschildren  = true
-       [[menu.main]]
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2026"
        url = "/gallery/photo-gallery-2026"
-       weight = 1    
-       [[menu.main]]
+       weight = 10    
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2025"
        url = "/gallery/photo-gallery-2025"
-       weight = 2    
-       [[menu.main]]
+       weight = 20    
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2024"
        url = "/gallery/photo-gallery-2024"
-       weight = 3
-       [[menu.main]]
+       weight = 30
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2023"
        url = "/gallery/photo-gallery-2023"
-       weight = 4
-       [[menu.main]]
+       weight = 40
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2022"
        url = "/gallery/photo-gallery-2022"
-       weight = 5
-       [[menu.main]]
+       weight = 50
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2021"
        url = "/gallery/photo-gallery-2021"
-       weight = 6
-       [[menu.main]]
+       weight = 60
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2020"
        url = "/gallery/photo-gallery-2020"
-       weight = 7
-       [[menu.main]]
+       weight = 70
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2019"
        url = "/gallery/photo-gallery-2019"
-       weight = 8
-       [[menu.main]]
+       weight = 80
+       [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2018"
        url = "/gallery/photo-gallery-2018"
-       weight = 9
-      [[menu.main]]
+       weight = 90
+      [[menus.main]]
        parent = "photogallery"
        name = "Photo Gallery 2017"
        url = "/gallery/photo-gallery-2017"
-       weight = 10
-  [[menu.main]]
+       weight = 100
+  [[menus.main]]
     name = "Blog"
     url = "/blog/"
-    weight = 6
-  [[menu.main]]
+    weight = 60
+  [[menus.main]]
     name = "Contatti"
     url = "/contatti/"
-    weight = 7
+    weight = 70
 
 [sitemap] 
   changefreq = "monthly"
   priority = 0.5
   filename = "sitemap.xml"  
-
-
 
 [privacy]
   [privacy.disqus]
@@ -149,6 +147,9 @@ home = ["HTML", "RSS", "JSON"]
   searchSections = ["blog","eventi","i-nostri-viaggi"]
   # main section
   mainSections = ["blog"]
+
+[params.ananke.header]
+   navigation = [["logo"], ["menu", "social", "search"]]
 
 ############################## scripts ##############################
 # JS scripts

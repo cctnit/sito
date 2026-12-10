@@ -2,7 +2,7 @@
 title: "Castagnata 2017"
 date: 2017-11-14T20:56:09+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "Castagne.jpg"
 summary: "Saremo a Martignacco a mangiare le Castagne ..."
 tags: ["eventi"]

@@ -2,7 +2,7 @@
 title: "Assemblea dei Soci 2019"
 date: 2019-02-24T20:44:08+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "AssembleaSoci.jpg"
 summary: "In occasione della seconda Assemblea Ordinaria dei soci ..."
 tags: ["eventi"]

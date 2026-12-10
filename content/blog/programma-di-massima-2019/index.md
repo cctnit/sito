@@ -2,6 +2,7 @@
 title: "Programma Di Massima 2019"
 date: 2018-12-14T11:22:05+01:00
 draft: false
+omit_header_text: true
 featured_image: "Programma2019.jpg"
 summary: "Programma di massima per l'anno 2019 ..."
 tags: ["comunicazioni"]

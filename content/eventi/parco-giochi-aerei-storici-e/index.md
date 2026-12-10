@@ -2,7 +2,7 @@
 title: "Parco giochi aerei storici e "
 date: 2023-04-28T20:51:52+01:00
 draft: false
-omit_header_text: false
+omit_header_text: true
 featured_image: "AereiStorici.jpg"
 summary: "Abbiamo visitato un Parco giochi costruito interamente a mano ..."
 tags: ["eventi","uscite nazionali"]

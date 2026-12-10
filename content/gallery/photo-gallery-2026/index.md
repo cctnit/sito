@@ -20,7 +20,10 @@ album:
     album_img: "Spagna.jpg"
     link: "https://photos.app.goo.gl/aija99NUT4H9JXrXA"
     alt: "La Sagrada Familia"
-
+  - title: "Mercatini 2026 a Bologna e Caorle"
+    album_img: "Caorle2026.jpg"
+    link: "https://photos.app.goo.gl/hPA45UFXMFNdbGvCA"
+    alt: "Auguri da Caorle.jpg"
 
 ---
 

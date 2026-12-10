@@ -2,6 +2,7 @@
 title: "Castagnata 2026"
 date: 2026-10-14T18:28:55+01:00
 draft: false
+omit_header_text: true
 summary: "Programma della Castagnata 2026"
 featured_image: "Castagne.jpg"
 tags: ["comunicazioni"]

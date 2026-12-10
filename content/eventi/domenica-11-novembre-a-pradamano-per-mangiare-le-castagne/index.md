@@ -2,7 +2,7 @@
 title: "Domenica 11 Novembre a Pradamano per mangiare le castagne"
 date: 2018-10-10T20:48:38+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "Castagne.jpg"
 summary: "Anche quest'anno il CCTN organizza la tradizionale  ..."
 tags: ["eventi"]

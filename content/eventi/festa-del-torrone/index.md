@@ -2,7 +2,7 @@
 title: "Festa del Torrone"
 date: 2017-11-13T20:56:31+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "FestaTorrone2017.jpg"
 summary: "La Festa del Torrone di Cremona offre ..."
 tags: ["eventi", "uscite nazionali"]

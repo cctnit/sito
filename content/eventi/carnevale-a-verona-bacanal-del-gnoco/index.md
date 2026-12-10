@@ -2,6 +2,7 @@
 title: "Carnevale a Verona - Bacanal del gnoco"
 date: 2019-02-24T15:18:49+01:00
 draft: false
+omit_header_text: true
 featured_image: "carnevale.jpg"
 summary: "Per Carnevale parteciperemo al tradizionale Bacanal del gnoco a Verona"
 tags: ["eventi", "uscite nazionali"]

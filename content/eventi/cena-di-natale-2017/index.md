@@ -2,7 +2,7 @@
 title: "Cena Di Natale 2017"
 date: 2017-11-26T20:55:24+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "CenaNatale2017.jpg"
 summary: "Sabato 16 dicembre ci troveremo all'Agriturismo ..."
 tags: ["eventi"]

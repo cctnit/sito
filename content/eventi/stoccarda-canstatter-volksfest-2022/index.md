@@ -2,7 +2,7 @@
 title: "Stoccarda Canstatter VolksFest 2022"
 date: 2022-10-10T20:41:33+01:00
 draft: false
-
+omit_header_text: true
 featured_image: "canstattervolksfest2022.jpg"
 summary: "Da domenica 02 a sabato 7 ottobre saremo a Stoccarda alla Canstatter Folksfest ..."
 tags: ["eventi", "uscite internazionali"]
