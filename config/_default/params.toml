@@ -1,0 +1,6 @@
+[ananke.social.follow]
+networks = ["facebook"]
+[ananke.social.facebook]
+username = "CamperClubTorreNatisone"
+[ananke.social.share]
+networks = ["facebook"]

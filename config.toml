@@ -138,7 +138,6 @@ home = ["HTML", "RSS", "JSON"]
   cover_dimming_class = "bg-black-10"
   featured_image = "/images/Home.jpg"
   recent_posts_number = 3
-  # custom_css = ["custom.css"]
   indirizzo_footer = "indirizzo: via Cividale 21- 33042 Buttrio (UD) - C.F. 9414372301"
   cctntags = ["uscite nazionali", "uscite internazionali", "comunicazioni", "eventi"]
   ananke.custom_css = ["css/solid.min.css", "css/fontawesome.min.css", "css/custom.css"]
@@ -163,7 +162,3 @@ home = ["HTML", "RSS", "JSON"]
   link = "js/search.js"
 [[params.plugins.js]]
   link = "js/infiniteslidev2.js"
-
-[[params.ananke_socials]]
-  name = "facebook"
-  url = "https://www.facebook.com/CamperClubTorreNatisone"
