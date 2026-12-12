@@ -6,7 +6,8 @@ draft: false
 summary: ''
 layout: "eventi"
 featured_image: 'images/Campers.jpg'
-
+params:
+  show_list_images: true
 ---
 
 

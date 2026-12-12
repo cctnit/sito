@@ -1,9 +1,14 @@
+{{/* deriva da ananke\layouts\single.html */}}
 {{ define "header" }}
    {{/* We can override any block in the baseof file be defining it in the template */}}
   {{ partials.Include "page-header.html" . }}
 {{ end }}
 
 {{ define "main" }}
+  
+  {{/* tolto related contents si usa microformati.html */}}
+  {{/* tolto - $related_content := .Site.RegularPages.Related . - */}}
+  {{/* tolto - $needs_aside := or .Params.toc $related_content - */}}
   {{ $page := .}}
   {{ $section := .Site.GetPage "section" .Section }}
   <article class="flex-l flex-wrap justify-between mw8 center ph3">
@@ -15,7 +20,8 @@
           */}}
         {{.CurrentSection.Title }}
       </aside>
-      {{- partials.Include "social/share.html" . . -}}
+      {{- partials.Include "hook.html" ( dict "hook" "article/section-link"  "context" . ) -}}
+      {{- partials.IncludeCached "social/share.html" . . -}}
       <h1 class="f1 athelas mt3 mb1">
         {{- .Title -}}
       </h1>
@@ -33,9 +39,9 @@
       </p>
       {{ end }}
       {{/* Hugo uses Go's date formatting is set by example. Here are two formats */}}
-      {{ if not .Date.IsZero }}
-      <time class="f6 mv4 dib tracked" {{ printf `datetime="%s"` (.Date.Format "2006-01-02T15:04:05Z07:00") | safeHTMLAttr }}>
-        {{- .Date.Format (default "January 2, 2006" .Site.Params.date_format) -}}
+      {{ if partials.Include "func/ShowDate.html" (dict "page" . "key" "show_single_date") }}
+      <time class="f6 mv4 dib tracked" {{ fmt.Printf `datetime="%s"` (.Date.Format "2006-01-02T15:04:05Z07:00") | safe.HTMLAttr }}>
+        {{- .Date | time.Format (compare.Default "January 2, 2006" .Site.Params.date_format) -}}
       </time>
       {{end}}
 
@@ -45,16 +51,26 @@
           2) A section front matter value is set `show_reading_time = true`
           3) A page front matter value is set `show_reading_time = true`
         */}}
-      {{ if (or (eq (.Param "show_reading_time") true) (eq $section.Params.show_reading_time true) )}}
-        <span class="f6 mv4 dib tracked"> - {{ i18n "readingTime" .ReadingTime }} </span>
-        <span class="f6 mv4 dib tracked"> - {{ i18n "wordCount" .WordCount }} </span>
+      {{ if (or (compare.Eq (.Param "show_reading_time") true) (compare.Eq $section.Params.show_reading_time true) )}}
+        {{ $readingTime := .ReadingTime }}
+        {{ with .Site.Params.reading_speed }}
+            {{ $readingTime = div (float $.WordCount) . }}
+            {{ $readingTime = math.Ceil $readingTime }}
+            {{ $readingTime = int $readingTime }}
+        {{ end }}
+        <span class="f6 mv4 dib tracked"> - {{ lang.translate "readingTime" $readingTime }} </span>
+        <span class="f6 mv4 dib tracked"> - {{ lang.translate "wordCount" .WordCount }} </span>
       {{ end }}
     </header>
     <div class="nested-copy-line-height lh-copy {{ $.Param "post_content_classes"  | default "serif"}} f4 nested-links nested-img mid-gray pr4-l w-two-thirds-l">
+      {{- partials.Include "hook.html" (dict "hook" "content-before" "context" .) -}}
       {{- .Content -}}
+      {{- partials.Include "hook.html" (dict "hook" "content-after" "context" .) -}}
+      {{- partials.Include "categories.html" . -}}
       {{- partials.Include "tags.html" . -}}
       <div class="mt6 instapaper_ignoref">
       {{ if .Site.Config.Services.Disqus.Shortname }}
+        {{/* former internal template */}}
         {{ partial "disqus.html" . }}
       {{ end }}
       {{ if .Site.Params.commentoEnable }}
@@ -62,7 +78,7 @@
       {{ end }}
       </div>
     </div>
-
+    {{/* nell'aside al posto dei correlati vengono inclusi i microformati dell'evento */}}
     <aside class="w-30-l mt6-l">
       {{- partials.Include "evento-microformati.html" . -}}
     </aside>

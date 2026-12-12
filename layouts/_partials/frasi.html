@@ -1,3 +1,4 @@
+{{/* partial per inserimento frasi scorrevoli in homepage  */}}
 <div  class="slideshow-container mw-100 w-100-ns center bg-center" style="background-image:url(/images/home-parallax.jpg);">
       {{ if .Params.frasi.enable }}
         {{ with .Params.frasi }}
@@ -22,7 +23,7 @@
         <a class="next f2 white" onclick="plusSlides(1)"><i class="fas fa-angle-right f2"></i></a>
       {{ end }}
 </div>
-  <!--
+<!--
   <div class="dot-container">
     <span class="dot" onclick="currentSlide(1)"></span> 
     <span class="dot" onclick="currentSlide(2)"></span> 
