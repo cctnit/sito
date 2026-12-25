@@ -1,11 +1,11 @@
-# Ananke Theme for Hugo
+# Ananke theme for Hugo
 
 Ananke is a flexible, production-ready starter theme for [Hugo](https://gohugo.io/) focused on accessibility, performance, and maintainable defaults.
 
 ![Ananke screenshot](images/screenshot.png)
 
-* Demo: [ananke-theme.netlify.app](https://ananke-theme.netlify.app/)
-* Documentation: [ananke-documentation.netlify.app](https://ananke-documentation.netlify.app/)
+* Demo: [gohugo-ananke.github.io/documentation](https://gohugo-ananke.github.io/documentation/)
+* Documentation: [gohugo-ananke.github.io/documentation](https://gohugo-ananke.github.io/documentation/)
 * Changelog: [CHANGELOG.md](CHANGELOG.md)
 
 > [!IMPORTANT]
@@ -43,21 +43,21 @@ Ananke is a flexible, production-ready starter theme for [Hugo](https://gohugo.i
 
 Ananke supports both installation methods:
 
-* [Install as Hugo Module (recommended)](https://ananke-documentation.netlify.app/installation/gohugo-module/)
-* [Install as Git Submodule](https://ananke-documentation.netlify.app/installation/git-submodule/)
+* [Install as Hugo Module (recommended)](https://gohugo-ananke.github.io/documentation/get-started/hugo-module/)
+* [Install as Git Submodule](https://gohugo-ananke.github.io/documentation/get-started/git-submodule/)
 
 If you are new to Hugo, see Hugo's official quick start: [gohugo.io/getting-started/quick-start](https://gohugo.io/getting-started/quick-start/).
 
-## Getting Started
+## Getting started
 
 After installation, use these guides to configure your site:
 
-* [Getting Started](https://ananke-documentation.netlify.app/getting-started/)
-* [Configuration](https://ananke-documentation.netlify.app/configuration/)
-* [Customisation](https://ananke-documentation.netlify.app/customisation/)
-* [Troubleshooting](https://ananke-documentation.netlify.app/troubleshooting/)
+* [Getting Started](https://gohugo-ananke.github.io/documentation/get-started/)
+* [Configuration](https://gohugo-ananke.github.io/documentation/configuration/)
+* [Customisation](https://gohugo-ananke.github.io/documentation/customisation/)
+* [Troubleshooting](https://gohugo-ananke.github.io/documentation/help/troubleshooting/)
 
-## Support and Contributions
+## Support and contributions
 
 * Bug reports: [GitHub Issues](https://github.com/gohugo-ananke/ananke/issues)
 * Questions and feature ideas: [GitHub Discussions](https://github.com/gohugo-ananke/ananke/discussions)

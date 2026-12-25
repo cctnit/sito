@@ -1,20 +1,20 @@
-# synch-social-icons.ts
+# `synch-social-icons.ts`
 
 Synchronises local SVG icons with the upstream `simple-icons` repository.
 
 The script is intended for folders such as `assets/ananke/socials/` that already contain SVG icon files. By default it runs in dry-run mode, compares local files with upstream files from `simple-icons/icons/`, and reports what would change.
 
-- [Usage](#usage)
-- [CLI options](#cli-options)
-- [Behaviour](#behaviour)
-- [Default mode](#default-mode)
-- [Full sync mode](#full-sync-mode)
-- [Output states](#output-states)
-- [Progress output](#progress-output)
-- [JSON output](#json-output)
-- [Recommendations](#recommendations)
-- [Notes](#notes)
-- [Adding new icons](#adding-new-icons)
+* [Usage](#usage)
+* [CLI options](#cli-options)
+* [Behaviour](#behaviour)
+* [Default mode](#default-mode)
+* [Full sync mode](#full-sync-mode)
+* [Output states](#output-states)
+* [Progress output](#progress-output)
+* [JSON output](#json-output)
+* [Recommendations](#recommendations)
+* [Notes](#notes)
+* [Adding new icons](#adding-new-icons)
 
 ## Usage
 
@@ -36,7 +36,7 @@ Apply updates to changed local files:
 node src/scripts/update-social-icons.ts --apply
 ```
 
-Apply updates and delete local files that are not present upstream:
+Apply updates and delete local files that are not present upstream. Do not commit the deletion of `envelope`, `hacker-news`, `slack`, `stack-overflow`, `twitter`, and `x-twitter`: these Font Awesome icons have no upstream file with the same name, and the built-in networks use them:
 
 ```bash
 node src/scripts/update-social-icons.ts --apply --delete

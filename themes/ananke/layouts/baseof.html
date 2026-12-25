@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
     {{/* NOTE: the Site's title, and if there is a page title, that is set too */}}
-    <title>{{ block "title" . }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
+    <title>{{ block "title" . }}{{ with partials.Include "func/GetExplicitPageField.html" (dict "page" . "field" "title") }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
     <meta name="viewport" content="width=device-width,minimum-scale=1">
     <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
     {{ hugo.Generator }}
@@ -15,12 +15,8 @@
     {{ else }}
       <meta name="robots" content="noindex, nofollow">
     {{ end }}
-    {{ with .Params.author | compare.Default .Site.Params.author }}
-      {{- $author := . -}}
-      {{- if reflect.IsSlice . -}}
-        {{- $author = collections.Delimit . ", " | transform.Plainify -}}
-      {{- end -}}
-      <meta name="author" content="{{ $author }}">
+    {{ with partials.Include "func/GetAuthors.html" . }}
+      <meta name="author" content="{{ . | transform.Plainify | transform.HTMLUnescape }}">
     {{ end }}
 
     {{ partials.Include "site-style.html" . }}
@@ -58,8 +54,12 @@
 
   {{- $environment := hugo.Environment | default "production" -}}
 
-  {{/* Generate dynamic classes for the body tag */}}
-  {{- $body_classes := slice "ma0" ($.Param "body_classes" | default "avenir bg-near-white") $environment -}}
+  {{/*
+    Generate dynamic classes for the body tag. The body is a column with at least
+    the height of the window. `main` takes the free space, which keeps the footer
+    at the bottom of short pages.
+  */}}
+  {{- $body_classes := slice "ma0 flex flex-column min-vh-100" ($.Param "body_classes" | default "avenir bg-near-white") $environment -}}
   {{- $body_classes = $body_classes | append (printf "is-%s" .Kind) -}}
 
   {{- if .IsPage -}}
@@ -77,7 +77,7 @@
     {{/* @deprecated 2.21.0 remove in 3.0.0: include site-header.html directly (see #1120) */ -}}
     {{ block "header" . }}{{ partials.Include "func/header/IncludeChecked.html" (collections.Dictionary "name" "site-header.html" "page" .) }}{{ end }}
     {{- partials.Include "hook.html" (dict "hook" "header-after" "context" .) -}}
-    <main class="pb7" role="main">
+    <main class="pb7 flex-grow-1" role="main">
       {{- partials.Include "hook.html" (dict "hook" "main-before" "context" .) -}}
       {{ block "main" . }}{{ end }}
       {{- partials.Include "hook.html" (dict "hook" "main-after" "context" .) -}}

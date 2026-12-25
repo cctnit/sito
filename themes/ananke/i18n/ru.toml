@@ -10,6 +10,9 @@ other = "Недавние {{.Title }}"
 [readMore]
 other = "читать дальше"
 
+[by]
+other = "Автор"
+
 [whatsInThis]
 other = "Содержание {{ .Type }}"
 
@@ -39,3 +42,6 @@ other = "{{ .Name }} страница"
 
 [menuToggle]
 other = "Меню"
+
+[translations]
+other = "Переводы"

@@ -289,7 +289,7 @@ Ananke uses Tachyons spacing, width, flexbox, and breakpoint suffixes as its lay
 
 ### Global shell
 
-* Base layout: `<body class="ma0 avenir bg-near-white ...">`, a header block, `<main class="pb7">`, and a footer.
+* Base layout: `<body class="ma0 flex flex-column min-vh-100 avenir bg-near-white ...">`, a header block, `<main class="pb7 flex-grow-1">`, and a footer. `main` takes the free height, so the footer is at the bottom of the window on short pages.
 * The body receives state classes such as `production`, `development`, `is-page`, `is-section`, and `page-{content-base-name}` for targeted overrides.
 * Main content leaves a large bottom padding (`pb7`) so pages breathe above the footer.
 
@@ -337,7 +337,7 @@ The base visual language favours crisp rectangular layout with occasional soft c
 
 ### Site header
 
-The site header has two states. With a featured image, the header becomes a cover image with a dimming overlay and white text. Without a featured image, it becomes a solid structural band using `background_color_class` or `bg-black`. Header title defaults to `f2 f-subheadline-l fw2` and supporting text defaults to lightweight responsive copy.
+The site header has two states. With a featured image, the header becomes a cover image with a dimming overlay and white text. Without a featured image, it becomes a solid structural band using `background_color_class` or `bg-black`. Header title defaults to `f2 f-subheadline-l fw2` and supporting text defaults to lightweight responsive copy. `header_text_color` replaces the colour of both. Its site value applies only to headers without an image, because a colour that suits a light band is often unreadable on the dimmed image.
 
 ### Navigation
 
@@ -367,7 +367,7 @@ The contact shortcode uses a sans-serif black form, bold small labels, light-gra
 
 ### Social links
 
-Social links use inline SVG icons at `32px` by `32px`, inheriting `currentColor`. The base color is neutral gray; network-specific hover colors are generated from configuration when follow networks are enabled. The new-window icon appears only on hover via opacity.
+Social links use inline SVG icons at `32px` by `32px`, inheriting `currentColor`. The base color is neutral gray; network-specific hover colors are generated from configuration when follow networks are enabled.
 
 ### Code blocks
 

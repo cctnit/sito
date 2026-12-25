@@ -2,13 +2,16 @@
 other = "Lisää"
 
 [allTitle]
-other = "Kaikki kirjoitukset"
+other = "Kaikki {{.Title }}"
 
 [recentTitle]
 other = "Viimeisimmät kirjoitukset" 
 
 [readMore]
 other = "lue lisää"
+
+[by]
+other = "Kirjoittaja"
 
 [whatsInThis]
 other = "Sisältö"
@@ -47,3 +50,6 @@ other = "{{ .Name }} sivu"
 
 [menuToggle]
 other = "Valikko"
+
+[translations]
+other = "Käännökset"

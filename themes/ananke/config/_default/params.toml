@@ -3,9 +3,20 @@ responsive_image_widths = [480, 960, 1440, 1920] # header image widths in pixels
 show_recent_posts = true # show recent posts on the homepage
 show_categories = true # show categories terms on single pages
 copy_code = true # show a copy-to-clipboard button on code blocks (progressive enhancement)
+custom_css = [] # stylesheets added after the theme styles, for example ["custom.css"] for assets/ananke/css/custom.css
 
 [ananke.home]
 content_alignment = "center" # options: left, center, right
+
+# Front matter can override the `show_*` options directly under `ananke`, for
+# example `ananke.show_date`, and `show_list_images` under `ananke.pages`.
+[ananke.pages]
+show_date = true # show dates on single pages and summary cards
+# Unset by default, because a value here takes priority over `show_date`.
+# show_single_date = true # show dates on single pages
+# show_summary_date = true # show dates on summary cards
+show_section_title = true # show the section title on compact summary cards
+show_list_images = false # use image cards on list pages
 
 [ananke.header]
 # Layout of the navigation bar. Each entry is a group of components. Groups are
@@ -54,10 +65,9 @@ submenu = "" # submenu <ul>: "list ma0 pv2 ph0 br2 ba b--white-20" plus backgrou
 submenu_link = "" # submenu link: "db pv2 ph3 f5 white-90 hover-white hover-bg-white-10 no-underline"
 
 [ananke.social]
-icon_path = "ananke/socials/%s.svg"
+icon_path = "ananke/socials/%s.svg" # icon files in assets/, `%s` is the icon name; missing icons come from the theme
 
 [ananke.social.follow]
-new_window_icon = false # show a little "opens in new window" icon next to the link
 # add networks to this list in your local config to enable them, remove them to disable them.
 # networks = [
 #   "facebook",
@@ -68,6 +78,7 @@ new_window_icon = false # show a little "opens in new window" icon next to the l
 [ananke.social.share]
 icons = true # show icons for each share link
 sharetext = true # show the share text
+disable_share = false # hide all share links; `disable_share` in front matter overrides this
 # add networks to this list in your local config to enable them, remove them to disable them.
 # networks = [
 #   "email",
@@ -151,7 +162,7 @@ slug = "linkedin"
 label = "LinkedIn"
 color = "#0077b5"
 profile = "http://linkedin.com/in/%s"
-icon = "linkedin" # font awesome brand icon name
+icon = "linkedin" # not shipped for legal reasons (#1056): the link shows its label until the site adds the file
 link = "https://www.linkedin.com/shareArticle"
 [ananke.social.networks.linkedin.particles]
 url = "permalink"
@@ -183,8 +194,8 @@ icon = "pinterest" # font awesome brand icon name
 link = "https://pinterest.com/pin/create/button/"
 [ananke.social.networks.pinterest.particles]
 url = "permalink"
-media = "permalink"
-description = "description"
+media = "image"
+description = "title"
 
 [ananke.social.networks.reddit]
 slug = "reddit"
@@ -270,7 +281,6 @@ color = "#25d366"
 profile = false
 icon = "whatsapp" # font awesome brand icon name
 link = "whatsapp://send"
-linkintext = true
 [ananke.social.networks.whatsapp.particles]
 text = "description"
 

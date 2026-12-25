@@ -1,5 +1,91 @@
 # Changelog
 
+## [2.25.0](https://github.com/gohugo-ananke/ananke/compare/v2.24.1...v2.25.0) (2026-12-22)
+
+### Feat
+
+* **header:** add a setting for the header text colour ([#1181](https://github.com/gohugo-ananke/ananke/issues/1181)) ([5a8374e](https://github.com/gohugo-ananke/ananke/commit/5a8374e7a5ad3311ad5f316615a23bb50cc78ebb)), closes [#1079](https://github.com/gohugo-ananke/ananke/issues/1079)
+* **images:** add responsive AVIF header images ([#1180](https://github.com/gohugo-ananke/ananke/issues/1180)) ([53380bd](https://github.com/gohugo-ananke/ananke/commit/53380bd3478db00c77b6bcf911f1580f9406f9fc)), closes [#1131](https://github.com/gohugo-ananke/ananke/issues/1131) [#1027](https://github.com/gohugo-ananke/ananke/issues/1027)
+* **layouts:** show the table of contents on normal pages ([#1183](https://github.com/gohugo-ananke/ananke/issues/1183)) ([ee55f5b](https://github.com/gohugo-ananke/ananke/commit/ee55f5bb085c34d8b4da35bfa04861556a073cb7)), closes [#446](https://github.com/gohugo-ananke/ananke/issues/446)
+
+### Fix
+
+* **config:** ship defaults for custom CSS and page options ([#1171](https://github.com/gohugo-ananke/ananke/issues/1171)) ([813e6e5](https://github.com/gohugo-ananke/ananke/commit/813e6e5c2792b3a094e7ebd21289ef978b5bfd03)), closes [#1024](https://github.com/gohugo-ananke/ananke/issues/1024)
+* **hooks:** list the hooks of the whole build once ([#1179](https://github.com/gohugo-ananke/ananke/issues/1179)) ([b3ba1e8](https://github.com/gohugo-ananke/ananke/commit/b3ba1e89cb3025190c3abc0c9f44adc74027b8bd)), closes [#965](https://github.com/gohugo-ananke/ananke/issues/965)
+* **layouts:** bring back the links to all posts on the homepage ([#1178](https://github.com/gohugo-ananke/ananke/issues/1178)) ([0efc7f4](https://github.com/gohugo-ananke/ananke/commit/0efc7f4d249ee16ef3f307688320aebf772889b8)), closes [#833](https://github.com/gohugo-ananke/ananke/issues/833)
+* **layouts:** keep the footer at the bottom of short pages ([#1182](https://github.com/gohugo-ananke/ananke/issues/1182)) ([16bb665](https://github.com/gohugo-ananke/ananke/commit/16bb66581336452aeb9fb1a22398ad463bcdcd80)), closes [#502](https://github.com/gohugo-ananke/ananke/issues/502)
+* **layouts:** show the same author line on single pages and image cards ([#1175](https://github.com/gohugo-ananke/ananke/issues/1175)) ([ed2517c](https://github.com/gohugo-ananke/ananke/commit/ed2517c634d34008d92d20a4fbd64cbacbcb6bd0)), closes [#1143](https://github.com/gohugo-ananke/ananke/issues/1143)
+* **social:** remove the LinkedIn icon again ([#1177](https://github.com/gohugo-ananke/ananke/issues/1177)) ([eb43401](https://github.com/gohugo-ananke/ananke/commit/eb43401790aee87a20d4bb24b80ce48ea74361b7)), references [#1056](https://github.com/gohugo-ananke/ananke/issues/1056)
+* **social:** respect disable_share in site configuration and front matter ([#1172](https://github.com/gohugo-ananke/ananke/issues/1172)) ([6f73b71](https://github.com/gohugo-ananke/ananke/commit/6f73b71a84ee241679b5b0089b801eb503f18517)), closes [#1140](https://github.com/gohugo-ananke/ananke/issues/1140)
+* **social:** restore missing icons and skip links without an address ([#1173](https://github.com/gohugo-ananke/ananke/issues/1173)) ([7624b1e](https://github.com/gohugo-ananke/ananke/commit/7624b1ed50dbcecc746ed710f036500f30819829)), closes [#1142](https://github.com/gohugo-ananke/ananke/issues/1142)
+* **social:** share the title and featured image on Pinterest ([#1174](https://github.com/gohugo-ananke/ananke/issues/1174)) ([feeb82b](https://github.com/gohugo-ananke/ananke/commit/feeb82be12f8e7d325e6b64821d65e3e6d635907)), closes [#812](https://github.com/gohugo-ananke/ananke/issues/812)
+* **social:** use icon_path and remove the unused new_window_icon ([#1176](https://github.com/gohugo-ananke/ananke/issues/1176)) ([1153e3d](https://github.com/gohugo-ananke/ananke/commit/1153e3d71b8543b6a52fd199b5dec79cf846dc25)), closes [#1141](https://github.com/gohugo-ananke/ananke/issues/1141)
+
+## [2.24.1](https://github.com/gohugo-ananke/ananke/compare/v2.24.0...v2.24.1) (2026-12-22)
+
+### Fix
+
+* **i18n:** add the missing language switcher heading ([#1169](https://github.com/gohugo-ananke/ananke/issues/1169)) ([35cf6fe](https://github.com/gohugo-ananke/ananke/commit/35cf6fe1b196bf528be788f0c58ff5c187dab824)), references [#1167](https://github.com/gohugo-ananke/ananke/issues/1167) [#1168](https://github.com/gohugo-ananke/ananke/issues/1168)
+
+### Chore
+
+* **netlify:** remove the Netlify integration ([#1166](https://github.com/gohugo-ananke/ananke/issues/1166)) ([d2baa28](https://github.com/gohugo-ananke/ananke/commit/d2baa285a9e194a2c0429a3d54a2ce19e570aec6))
+* **release:** promote development to main with a fast-forward push ([#1165](https://github.com/gohugo-ananke/ananke/issues/1165)) ([bfb3b25](https://github.com/gohugo-ananke/ananke/commit/bfb3b2566d5b7dea9bd286072f6eb0a7ea0c1399)), references [#1162](https://github.com/gohugo-ananke/ananke/issues/1162) [#1164](https://github.com/gohugo-ananke/ananke/issues/1164)
+
+### Docs
+
+* **contributing:** add the template dispatch token renewal guide ([#1164](https://github.com/gohugo-ananke/ananke/issues/1164)) ([4e1d0a8](https://github.com/gohugo-ananke/ananke/commit/4e1d0a818db3c92fad25a58e018c9d7b09e6364f)), references [#1161](https://github.com/gohugo-ananke/ananke/issues/1161)
+
+## [2.24.0](https://github.com/gohugo-ananke/ananke/compare/v2.23.0...v2.24.0) (2026-12-18)
+
+### Feat
+
+* **i18n:** show language labels in the language switcher ([8269245](https://github.com/gohugo-ananke/ananke/commit/8269245c6edc93bd6ca9564cf0a12f93714d6a15)), closes [#707](https://github.com/gohugo-ananke/ananke/issues/707)
+
+### Fix
+
+* **footer:** show the copyright on small screens ([039de0c](https://github.com/gohugo-ananke/ananke/commit/039de0cc607a6558ed8dd37bfdb884066ff54305)), closes [#449](https://github.com/gohugo-ananke/ananke/issues/449)
+* **i18n:** change Portuguese allTitle into a gender-neutral translation ([#1155](https://github.com/gohugo-ananke/ananke/issues/1155)) ([5f947fa](https://github.com/gohugo-ananke/ananke/commit/5f947fa7457f1f71833a2dbf6412fa2973d4eb4f)), closes [#1154](https://github.com/gohugo-ananke/ananke/issues/1154)
+* **i18n:** use the singular unit in the English reading time ([0df36e8](https://github.com/gohugo-ananke/ananke/commit/0df36e86dab038569301fe01326901ce856bf3fb)), closes [#870](https://github.com/gohugo-ananke/ananke/issues/870)
+* **layouts:** migrate reserved page field lookups ([#1133](https://github.com/gohugo-ananke/ananke/issues/1133)) ([f576279](https://github.com/gohugo-ananke/ananke/commit/f57627951304b21dbd807185b08b8ae2da040f45))
+* **layouts:** skip the home introduction when it has no content ([f6db2ff](https://github.com/gohugo-ananke/ananke/commit/f6db2ffa757d50f3167846bef57a9b9afd796fd1)), closes [#663](https://github.com/gohugo-ananke/ananke/issues/663)
+
+### Build
+
+* **deps:** bump actions/upload-artifact from 4.6.2 to 7.0.2 ([#1145](https://github.com/gohugo-ananke/ananke/issues/1145)) ([8b9a0e6](https://github.com/gohugo-ananke/ananke/commit/8b9a0e670a3449675b5d9fe5387028689414662c))
+* **deps:** bump peaceiris/actions-hugo from 3.2.1 to 3.3.0 ([#1152](https://github.com/gohugo-ananke/ananke/issues/1152)) ([43fe481](https://github.com/gohugo-ananke/ananke/commit/43fe481c6735814cdbc8c90fdf00ce41f6e46d7f))
+* **deps:** update dependencies ([fb504ba](https://github.com/gohugo-ananke/ananke/commit/fb504bac002696e722b8da1cde7fda5e352676d2))
+
+### Chore
+
+* **skills:** add draft release workflow ([#1139](https://github.com/gohugo-ananke/ananke/issues/1139)) ([6dccba7](https://github.com/gohugo-ananke/ananke/commit/6dccba710b9b402b93f79bf2eda068bf56a111df))
+* **skills:** add the Hugo review workflow and records ([#1136](https://github.com/gohugo-ananke/ananke/issues/1136)) ([7b2fc44](https://github.com/gohugo-ananke/ananke/commit/7b2fc448d364148274fca542e79b81117f02dffc)), references [#1131](https://github.com/gohugo-ananke/ananke/issues/1131) [#1132](https://github.com/gohugo-ananke/ananke/issues/1132) [#1001](https://github.com/gohugo-ananke/ananke/issues/1001) [#1133](https://github.com/gohugo-ananke/ananke/issues/1133) [#1134](https://github.com/gohugo-ananke/ananke/issues/1134) [#1135](https://github.com/gohugo-ananke/ananke/issues/1135)
+* **workspace:** add compatibility repository ([#1137](https://github.com/gohugo-ananke/ananke/issues/1137)) ([7dae5d3](https://github.com/gohugo-ananke/ananke/commit/7dae5d39dab8d2fe67fc8e28a59efb897670f21c))
+
+### Ci
+
+* **deps:** configure Dependabot updates ([#1138](https://github.com/gohugo-ananke/ananke/issues/1138)) ([d6888db](https://github.com/gohugo-ananke/ananke/commit/d6888db0dcb913b593ddebeb4e3f358f15f7d0d2))
+* **hugo:** use standard Hugo binaries ([#1134](https://github.com/gohugo-ananke/ananke/issues/1134)) ([f1e09c8](https://github.com/gohugo-ananke/ananke/commit/f1e09c8ac83eb35b192132bd79906f4a1fc0c566))
+* **lint:** lint configuration files and Markdown in CI ([20c9d28](https://github.com/gohugo-ananke/ananke/commit/20c9d288bd5838e3f0a2b8a8d7cc615c0b93f08a)), closes [#1021](https://github.com/gohugo-ananke/ananke/issues/1021)
+* **release:** dispatch template updates after stable releases ([#1161](https://github.com/gohugo-ananke/ananke/issues/1161)) ([305005c](https://github.com/gohugo-ananke/ananke/commit/305005ce4138a58eda643e037e1d1a3d43d3ff95))
+
+### Docs
+
+* **contributing:** require a documentation decision for each pull request ([#1144](https://github.com/gohugo-ananke/ananke/issues/1144)) ([4f66465](https://github.com/gohugo-ananke/ananke/commit/4f66465480a7d26f8a381220a8cedcd3df9c5b97)), references [#84](https://github.com/gohugo-ananke/ananke/issues/84) [#93](https://github.com/gohugo-ananke/ananke/issues/93) [gohugo-ananke/documentation#85](https://github.com/gohugo-ananke/documentation/issues/85)
+* **images:** refresh theme catalogue screenshots ([#1147](https://github.com/gohugo-ananke/ananke/issues/1147)) ([d28d10d](https://github.com/gohugo-ananke/ananke/commit/d28d10dec59589add1f1ae48fc73e1608c409781))
+* point theme demo to GitHub Pages ([efc495b](https://github.com/gohugo-ananke/ananke/commit/efc495b4a8f9fceba8c4cdca188450c8f1bc12b7))
+* **skills:** ground release notes in candidate evidence ([#1135](https://github.com/gohugo-ananke/ananke/issues/1135)) ([f8fd508](https://github.com/gohugo-ananke/ananke/commit/f8fd5086e6329c357c6dd2f72e54354047db7aba))
+* **tests:** mark the testing epic issues as closed ([a4edb31](https://github.com/gohugo-ananke/ananke/commit/a4edb31d90790428fad1d3477c15c891b14c9d83)), references [#1004](https://github.com/gohugo-ananke/ananke/issues/1004) [#1014](https://github.com/gohugo-ananke/ananke/issues/1014)
+* update current documentation links to GitHub Pages ([9675ff2](https://github.com/gohugo-ananke/ananke/commit/9675ff2dc36a5448f31e918676c402f7fa5b8f4a))
+
+### Refactor
+
+* **layouts:** remove the unused terms template ([3a7d82e](https://github.com/gohugo-ananke/ananke/commit/3a7d82e938f1c0929a623e0a343afac8da64b360)), closes [#941](https://github.com/gohugo-ananke/ananke/issues/941)
+
+### Test
+
+* **visual:** update the mobile baselines for the footer copyright ([3a205d3](https://github.com/gohugo-ananke/ananke/commit/3a205d352136d4e80ae404b5a4bb38b00ef806fb)), references [#449](https://github.com/gohugo-ananke/ananke/issues/449)
+
 ## [2.23.0](https://github.com/gohugo-ananke/ananke/compare/v2.22.0...v2.23.0) (2026-11-21)
 
 ### Feat

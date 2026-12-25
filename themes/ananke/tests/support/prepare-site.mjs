@@ -42,7 +42,7 @@ export function buildFixtureSite(options = {}) {
         "production",
         "--printPathWarnings",
         "--logLevel",
-        "warn",
+        "info",
         ...(options.config ? ["--config", options.config] : []),
       ],
       { encoding: "utf8" },
@@ -56,7 +56,7 @@ export function buildFixtureSite(options = {}) {
         (mode) =>
           `[ananke] Invalid ananke.navigation.submenu_mode "${mode}"; using split. Choose split, hover, click, or toplevel.`,
       );
-    checkDiagnostics(output, expectedWarnings);
+    checkDiagnostics(output, expectedWarnings, options.ignoredWarnings);
     options.onOutput?.(output);
     if (result.status !== 0) {
       throw new Error(`hugo build failed with code ${result.status}`);
@@ -67,12 +67,21 @@ export function buildFixtureSite(options = {}) {
   return destination;
 }
 
-export function checkDiagnostics(output, expectedWarnings = []) {
+export function checkDiagnostics(
+  output,
+  expectedWarnings = [],
+  ignoredWarnings = undefined,
+) {
   const warnings = stripVTControlCharacters(output)
     .split("\n")
-    .filter((line) => /^(?:WARN|DEPRECATED)\s/.test(line));
+    .filter((line) =>
+      /^(?:(?:WARN|DEPRECATED)\s|INFO\s+deprecated:)/.test(line),
+    );
   const matches = (line, expected) => {
-    const message = line.replace(/^(?:WARN|DEPRECATED)\s+/, "");
+    const message = line.replace(
+      /^(?:(?:WARN|DEPRECATED)\s+|INFO\s+deprecated:\s*)/,
+      "",
+    );
     return typeof expected === "string"
       ? message === expected
       : expected.test(message);
@@ -83,7 +92,9 @@ export function checkDiagnostics(output, expectedWarnings = []) {
     }
   }
   const unexpected = warnings.filter(
-    (line) => !expectedWarnings.some((expected) => matches(line, expected)),
+    (line) =>
+      !(ignoredWarnings && matches(line, ignoredWarnings)) &&
+      !expectedWarnings.some((expected) => matches(line, expected)),
   );
   if (unexpected.length) {
     throw new Error(

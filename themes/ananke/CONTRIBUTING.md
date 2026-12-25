@@ -1,4 +1,4 @@
-# Contributing to ananke
+# Contributing to Ananke
 
 Thanks for helping improve Ananke. This document describes the current contribution workflow for this repository.
 
@@ -13,6 +13,7 @@ Thanks for helping improve Ananke. This document describes the current contribut
 * [Pull request workflow](#pull-request-workflow)
 * [Circumventing git hooks](#circumventing-git-hooks)
 * [Documentation contributions](#documentation-contributions)
+  * [Documentation obligations](#documentation-obligations)
 * [Attribution](#attribution)
 * [License](#license)
 
@@ -28,7 +29,16 @@ Thanks for helping improve Ananke. This document describes the current contribut
 
 The project follows a structured release workflow based on conventional commits, staging branches, and automated versioning.
 
-For details, see [Branch Strategy](#branch-strategy). Publish a stable theme release from `main` before publishing the matching documentation. The documentation production build resolves the latest stable theme without changing its checked-in dependency files; preview builds can select an unreleased ref. Follow the [release and publication order](https://ananke-documentation.netlify.app/help/development/#release-and-publication-order), and confirm the resolved theme version in the documentation build log.
+For details, see [Branch Strategy](#branch-strategy). A stable release takes two commands on `main`:
+
+1. `npm run promote` pushes `development` to `main` as a fast-forward. It stops if the CI checks of the `development` head are missing, still running, or failed, or if a fast-forward is not possible. Use `npm run promote -- --dry-run` to see what it would do. An open promotion pull request from `development` to `main` is marked as merged automatically.
+2. `npm run release` creates the release. After a stable release, it runs `npm run promote -- --sync-development`, which pushes the release commit to `development` as a fast-forward. This push needs a role that can bypass the rules of `development`, because the new commit has no CI result yet.
+
+Do not use GitHub's "Rebase and merge" for promotions. It creates new commits on `main`, and `development` then needs a force-push to match `main` again.
+
+Publish a stable theme release from `main` before publishing the matching documentation. The documentation production build resolves the latest stable theme without changing its checked-in dependency files; preview builds can select an unreleased ref. Follow the [release and publication order](https://gohugo-ananke.github.io/documentation/help/development/#release-and-publication-order), and confirm the resolved theme version in the documentation build log.
+
+When a stable release is published, the workflow `.github/workflows/template-update-dispatch.yml` starts the "Update Ananke release" workflow in `template-hugo-mod` and `template-git-submod`. It skips pre-releases. For the Hugo Module template, it first waits until `proxy.golang.org` lists the new tag (up to 40 minutes). It needs the repository secret `ANANKE_TEMPLATE_DISPATCH_TOKEN`: a fine-grained personal access token with access to only the two template repositories and the permission "Actions: read and write". Renew this token before it expires, because the workflow cannot start the template updates without it. The expiry date and the renewal steps are in [Renew the template dispatch token](.github/TEMPLATE_DISPATCH_TOKEN.md). The daily schedule in the template repositories stays as a backup. To run the dispatch again, for example after you renew the token, start the workflow manually; it uses the latest stable release.
 
 ## Before you start
 
@@ -55,7 +65,7 @@ npm run dev
 npm run prepare
 ```
 
- This command is run automatically after `npm install` but you can run it manually to set up hooks in an existing clone or update changed hooks. It uses `simple-git-hooks` to install a commit hook that runs `lint-staged` for markdown files, which in turn runs linting tasks on staged files.
+ This command is run automatically after `npm install` but you can run it manually to set up hooks in an existing clone or update changed hooks. It uses `simple-git-hooks` to install a commit hook that runs `lint-staged`, which lints only the staged files: Biome for JavaScript, TypeScript, and JSON, markdownlint for Markdown, yamllint for YAML, zizmor for workflows, and lockfile-lint for `package-lock.json`. Install [yamllint](https://yamllint.readthedocs.io/) and [zizmor](https://docs.zizmor.sh/) locally, for example with `pipx install yamllint zizmor`.
 
 ## Reporting bugs and requesting features
 
@@ -72,13 +82,13 @@ flowchart LR
  main --> development
 ```
 
-This repository uses a linear, rebase-based branch model. Long-lived branches MUST stay connected to `main`, and merge commits MUST NOT be introduced.
+This repository uses a linear branch model. `main` and `development` MUST share the same commits: `main` only moves forward to commits that are already on `development`, and `development` only receives release commits from `main` as fast-forwards. Merge commits MUST NOT be introduced.
 
 ### Long-lived branches
 
 | Branch | Purpose | Release role | Write policy | Merge |
 | --- | --- | --- | --- | --- |
-| `main` | Stable source of truth | releases | Protected. Only receives reviewed PRs from `development`. | Rebase |
+| `main` | Stable source of truth | releases | Only receives fast-forward promotions of `development` (`npm run promote`). | Fast-forward |
 | `development` | Active development | pre-releases | Feature, fix, chore, and documentation PRs target this branch. | Squash |
 
 ### Branch naming
@@ -111,8 +121,10 @@ Follow [the manual testing guide](tests/manual-tests.md) after relevant UI chang
 4. Run quality checks locally:
 
 ```bash
-npm run lint:markdown
+npm run lint
 ```
+
+ `npm run lint` runs Biome, lockfile-lint, markdownlint, the TypeScript check, and yamllint on the whole repository. The `Theme tests` workflow runs the same command in CI.
 
 1. If your change affects behaviour, validate with Hugo locally (for example `hugo` or `hugo server` in the relevant project).
 2. Open a pull request with:
@@ -137,7 +149,18 @@ This should be used sparingly and only when you have a good reason to bypass che
 
 The theme documentation lives in a separate repository at [gohugo-ananke/documentation](https://github.com/gohugo-ananke/documentation).
 
-Please keep links relative where possible and remove stale references when updating pages.
+### Documentation obligations
+
+Every pull request with a user-facing change needs a matching pull request in the documentation repository, or a short reason in the pull request template why no change is needed. The check "Require a documentation decision" fails on pull requests into `development` until the documentation item is checked and the line "Documentation PR or reason:" has a value. Dependabot pull requests are exempt. The documentation organises pages by reader need: tutorials, how-to guides, explanation, and reference. Change only the document types that the change affects:
+
+* **New or changed option or shortcode:** update its row in the [configuration reference](https://gohugo-ananke.github.io/documentation/configuration/reference/) or its shortcode reference page. Give the type, default, scope (site, page, or both), the first release, and an example that you tested. Add or update the `docs` path of the entry in `tests/catalog.yaml`; the coverage gate requires it.
+* **Changed task or workflow:** update the how-to guide that describes it.
+* **Breaking change or deprecation:** add the change to [Update Ananke](https://gohugo-ananke.github.io/documentation/get-started/update-ananke/#changes-that-need-action) and link an upgrade guide.
+* **New concept or trade-off:** add or update an explanation page only when readers need it to make a choice. A feature does not need one page of each type.
+
+Mark a new feature with the `since` shortcode and its first release. Until that release is published, keep the documentation pull request unmerged, or mark the content as a preview. Do not describe unreleased behaviour as available.
+
+Publish the documentation only after the stable theme release, in the [release and publication order](https://gohugo-ananke.github.io/documentation/help/development/#release-and-publication-order).
 
 ## Attribution
 
