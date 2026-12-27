@@ -1,0 +1,29 @@
+  <div>
+    <ul class="pa0 flex-l">
+        <li class="white-70 f6 no-underline br3 ph3 pv2 mb2 dib white-70 sans-serif" style="list-style-type: none;">Tags: </li>
+        {{ range .Site.Params.cctntags }}
+        <li class="list">
+        <a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}" class="link f6 dim no-underline br3 ba ph3 pv2 mb2 mh1 dib white-70 sans-serif">
+            {{- . -}}
+        </a>
+        </li>
+        {{ end }}
+    </ul>
+  </div>
+  <div class="white-70 center">{{ .Site.Params.indirizzo_footer }} <a href="http://www.comune.buttrio.ud.it/">{{ partial "image.html" (dict "Src" "images/stemma_buttrio.png" "Size" "80x80" "Class" "w100 mw4-ns v-mid" "Alt" "Comune di Buttrio") }}</a> <a href="https://www.buri.it">{{ partial "image.html" (dict "Src" "images/buri_piccola.png" "Size" "50x49" "Class" "w100 mw4-ns v-mid" "Alt" "Pro Loco Buri") }}</a></div>
+  <div >
+    <a class="link f5 no-underline br-2 ph3 pv2 mb2 dib white-70 sans-serif" href="/blog/index.xml" type="application/rss+xml">
+      {{ partials.Include "svg/Feed-icon.svg" }}
+    </a> 
+    <a class="link f5 no-underline br-2 ph3 pv2 mb2 dib white-70 sans-serif" href="/privacy-policy">Privacy Policy</a>
+    <span class="white-70">Powered by:</span> 
+    <a class="link f5 no-underline br-2 ph3 pv2 mb2 dib white-70 sans-serif" href="https://github.com">
+      {{ partials.Include "image.html" (dict "Src" "images/github.jpg" "Size" "57x56" "Class" "w100 mw4-ns v-mid" ) }}
+    </a>
+    <a class="link f5 no-underline br-2 ph3 pv2 mb2 dib white-70 sans-serif" href="https://gohugo.io/">
+      {{ partials.Include "image.html" (dict "Src" "images/hugo.jpg" "Size" "92x26" "Class" "w100 mw4-ns v-mid" "Alt" "Fatto con Hugo") }}
+    </a>
+    <a class="link f5 no-underline br-2 ph3 pv2 mb2 dib white-70 sans-serif" href="https://github.com/gohugo-ananke">
+      {{ partials.Include "image.html" (dict "Src" "images/ananke.png" "Size" "40x40" "Class" "w100 mw4-ns v-mid" "Alt" "Fatto con Ananke") }}
+    </a>
+  </div>

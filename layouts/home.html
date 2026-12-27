@@ -55,6 +55,7 @@
   {{ $show_recent_posts := site.Params.ananke.show_recent_posts }}
   {{/* Create a variable with that section to use in multiple places. */}}
   {{ $section := collections.Where $.Site.RegularPages "Section" "in" $mainSections }}
+  {{ $section = partials.Include "func/GetOrderedPages.html" (collections.Dictionary "page" . "pages" $section) }}
   {{/* Check to see if the section is defined for ranging through it */}}
   {{ $section_count := len $section }}
   {{ if and ($show_recent_posts) (compare.Ge $section_count 1) }}
@@ -85,13 +86,13 @@
           <h1 class="f3">{{ lang.Translate "more" }}</h1>
           {{/* Now, range through the next four after the initial $n_posts items. Nest the requirements, "after" then "first" on the outside */}}
           {{ range (collections.First 4 (collections.After $n_posts $section))  }}
-            <h2 class="f5 fw4 mb4 dib mr3">
+            <h2 class="f5 fw4 mb4 dib {{ compare.Conditional ( compare.Eq $.Site.Language.Direction "rtl" ) "ml3" "mr3" }}">
               <a href="{{ .RelPermalink }}" class="link black dim">
                 {{ .Title }}
               </a>
             </h2>
           {{ end }}
-
+          {{/* Mantiene le vecchie impostazioni personalizzate: altri titoli della sezione corrente */}}
           {{/* As above, Use $section_name to get the section title, and URL. Use "with" to only show it if it exists */}}
           {{ with .Site.GetPage "section" $section_name }}
             <a href="{{ .RelPermalink }}" class="link db f6 pa2 br3 bg-mid-gray white dim w4 tc">{{ lang.Translate "allTitle" . }}</a>

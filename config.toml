@@ -105,6 +105,37 @@ home = ["HTML", "RSS", "JSON"]
     name = "Contatti"
     url = "/contatti/"
     weight = 70
+  [[menus.footer]]
+    name = "Home"
+    url = "/"
+    weight = 10
+  [[menus.footer]]
+    identifier = "chisiamo"
+    name = "Chi Siamo"
+    url = "/chi-siamo/"
+    weight = 20
+  [[menus.footer]]
+    name = "Eventi"
+    url = "/eventi/"
+    weight = 30
+  [[menus.footer]]
+    name = "I Nostri Viaggi"
+    url = "/i-nostri-viaggi/"
+    weight = 40
+  [[menus.footer]]
+    identifier = "photogallery"
+    name = "Photo Gallery"
+    url = "/gallery/"
+    weight = 50
+  [[menus.footer]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 60
+  [[menus.footer]]
+    name = "Contatti"
+    url = "/contatti/"
+    weight = 70
+  
 
 [sitemap] 
   changefreq = "monthly"
@@ -147,11 +178,16 @@ home = ["HTML", "RSS", "JSON"]
   # main section
   mainSections = ["blog"]
 
-[params.ananke.header]
-   navigation = [["logo"], ["menu", "social", "search"]]
-[params.ananke.pages]
-   show_lastmod = false
-   show_title_below_image = true
+  [params.ananke.header]
+    navigation = [["logo"], ["menu", "social", "search"]]
+  [params.ananke.footer]
+    text = ""
+  [params.ananke.pages]
+      show_lastmod = false
+      show_title_below_image = true
+  [params.ananke.home]
+      order_by = "date"
+      order_direction = "desc"
 
 ############################## scripts ##############################
 # JS scripts
