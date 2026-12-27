@@ -45,3 +45,24 @@ other = "Menu"
 
 [translations]
 other = "Vertalingen"
+
+[updated]
+other = "Bijgewerkt"
+
+[calloutNote]
+other = "Opmerking"
+
+[calloutTip]
+other = "Tip"
+
+[calloutImportant]
+other = "Belangrijk"
+
+[calloutWarning]
+other = "Waarschuwing"
+
+[calloutCaution]
+other = "Let op"
+
+[calloutDanger]
+other = "Gevaar"

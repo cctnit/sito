@@ -45,3 +45,24 @@ other = "Меню"
 
 [translations]
 other = "Переводы"
+
+[updated]
+other = "Обновлено"
+
+[calloutNote]
+other = "Примечание"
+
+[calloutTip]
+other = "Совет"
+
+[calloutImportant]
+other = "Важно"
+
+[calloutWarning]
+other = "Предупреждение"
+
+[calloutCaution]
+other = "Осторожно"
+
+[calloutDanger]
+other = "Опасность"

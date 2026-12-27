@@ -1,6 +1,3 @@
-[by]
-other = "di: "
-
 [more]
 other = "Altro"
 
@@ -8,10 +5,13 @@ other = "Altro"
 other = "Tutti {{.Title }}"
 
 [recentTitle]
-other = "Recenti {{.Title }}"
+other = "Recente {{.Title }}"
 
 [readMore]
 other = "leggi di più"
+
+[by]
+other = "di: "
 
 [whatsInThis]
 other = "Cosa c'è in {{ .Type }}"
@@ -34,8 +34,11 @@ other = "Indirizzo email obbligatorio."
 [send]
 other = "Invia"
 
+[since]
+other = "dal"
+
 [taxonomyPageList]
-other = "Qui sotto troverai le pagine che utilizzano il tag “{{ .Title }}”"
+other = "Qui sotto troverai le pagine che utilizzano il termine “{{ .Title }}”"
 
 [readingTime]
 one = "Un minuto di lettura"
@@ -47,3 +50,58 @@ other = "{{ .Count }} parole"
 
 [pageTitle]
 other = "Pagina {{ .Name }}"
+
+[submenuToggle]
+other = "{{ .Name }} sottomenu"
+
+[menuToggle]
+other = "Menu"
+
+[menuOverview]
+other = "Panoramica"
+
+[translations]
+other = "Traduzioni"
+
+[updated]
+other = "Aggiornato"
+
+[calloutNote]
+other = "Nota"
+
+[calloutTip]
+other = "Suggerimento"
+
+[calloutImportant]
+other = "Importante"
+
+[calloutWarning]
+other = "Avvertenza"
+
+[calloutCaution]
+other = "Attenzione"
+
+[calloutDanger]
+other = "Pericolo"
+
+[notFoundTitle]
+other = "Questa non è la pagina che stavi cercando"
+
+[copyCode]
+other = "Copia il codice negli appunti"
+
+[copyCodeLabel]
+other = "Copia"
+
+[copyCodeDone]
+other = "Copiato"
+
+[socialFollow]
+other = "segui su {{ .Name }} - Si apre in una nuova finestra"
+
+[socialShare]
+other = "Condividi su {{ .Name }}"
+
+[imageFrom]
+other = "immagine da {{ .Title }}"
+

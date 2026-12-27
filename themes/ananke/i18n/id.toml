@@ -53,3 +53,24 @@ other = "Menu"
 
 [translations]
 other = "Terjemahan"
+
+[updated]
+other = "Diperbarui"
+
+[calloutNote]
+other = "Catatan"
+
+[calloutTip]
+other = "Tips"
+
+[calloutImportant]
+other = "Penting"
+
+[calloutWarning]
+other = "Peringatan"
+
+[calloutCaution]
+other = "Hati-hati"
+
+[calloutDanger]
+other = "Bahaya"

@@ -7,6 +7,10 @@ custom_css = [] # stylesheets added after the theme styles, for example ["custom
 
 [ananke.home]
 content_alignment = "center" # options: left, center, right
+# Order of the recent posts. The homepage front matter can override both options.
+# weight: Hugo's default order, by weight, then the newest date, then the title.
+order_by = "weight" # options: weight, date, publishdate, lastmod, title
+order_direction = "" # options: asc, desc; empty is desc for dates, and asc for weight and title
 
 # Front matter can override the `show_*` options directly under `ananke`, for
 # example `ananke.show_date`, and `show_list_images` under `ananke.pages`.
@@ -15,6 +19,8 @@ show_date = true # show dates on single pages and summary cards
 # Unset by default, because a value here takes priority over `show_date`.
 # show_single_date = true # show dates on single pages
 # show_summary_date = true # show dates on summary cards
+show_lastmod = false # show the modification date on single pages, if it is on a later day than the date
+show_title_below_image = true # repeat the title in the article if the header image of a single page shows it
 show_section_title = true # show the section title on compact summary cards
 show_list_images = false # use image cards on list pages
 
@@ -37,6 +43,9 @@ navigation = [
 # Components below the navigation bar, from top to bottom. The theme ships
 # `title` and `description`.
 content = ["title", "description"]
+
+[ananke.footer]
+text = "" # Markdown text below the copyright, for example a licence or credits
 
 [ananke.navigation]
 # Desktop behaviour (from 60em). Below 60em, the hamburger opens a list with

@@ -1,5 +1,68 @@
 # Changelog
 
+## [2.29.0](https://github.com/gohugo-ananke/ananke/compare/v2.28.0...v2.29.0) (2026-12-26)
+
+### Feat
+
+* **i18n:** add Arabic translation ([#1210](https://github.com/gohugo-ananke/ananke/issues/1210)) ([89a3247](https://github.com/gohugo-ananke/ananke/commit/89a32471f7a78bdf9fc7423395806473dc25d5ff))
+* **i18n:** add localisation tools and translation records ([#1211](https://github.com/gohugo-ananke/ananke/issues/1211)) ([9818d3d](https://github.com/gohugo-ananke/ananke/commit/9818d3dcf4babdce6a33e95a5ae953f834105a75)), references [#299](https://github.com/gohugo-ananke/ananke/issues/299) [#392](https://github.com/gohugo-ananke/ananke/issues/392)
+* **i18n:** record translations made in the browser ([#1212](https://github.com/gohugo-ananke/ananke/issues/1212)) ([d7818ff](https://github.com/gohugo-ananke/ananke/commit/d7818ffa5d00ecc27e1e726f7b1091efb7775a1a)), references [#1211](https://github.com/gohugo-ananke/ananke/issues/1211)
+
+## [2.28.0](https://github.com/gohugo-ananke/ananke/compare/v2.27.0...v2.28.0) (2026-12-26)
+
+### Feat
+
+* **home:** add options for the order of the recent posts ([#1206](https://github.com/gohugo-ananke/ananke/issues/1206)) ([7d20973](https://github.com/gohugo-ananke/ananke/commit/7d2097369cf72e1b9e46489b0b8555c8fc04aa6e)), closes [#697](https://github.com/gohugo-ananke/ananke/issues/697), references [#703](https://github.com/gohugo-ananke/ananke/issues/703)
+* **layouts:** show Markdown alerts as callouts ([#1208](https://github.com/gohugo-ananke/ananke/issues/1208)) ([1ff7a19](https://github.com/gohugo-ananke/ananke/commit/1ff7a197c5c60f283c2a1cb4f5c9ea50757ab67c)), references [#989](https://github.com/gohugo-ananke/ananke/issues/989) [#1207](https://github.com/gohugo-ananke/ananke/issues/1207)
+* **shortcodes:** add a callout shortcode ([#1207](https://github.com/gohugo-ananke/ananke/issues/1207)) ([472724c](https://github.com/gohugo-ananke/ananke/commit/472724c1a4a8584ccc5ef0fab8037daf8876a06a)), closes [#989](https://github.com/gohugo-ananke/ananke/issues/989)
+
+### Fix
+
+* **layouts:** keep the social links below open header layers ([#1205](https://github.com/gohugo-ananke/ananke/issues/1205)) ([e7b0b39](https://github.com/gohugo-ananke/ananke/commit/e7b0b39f59884d8bc8d545733395dbbc98150661)), references [gohugo-ananke/documentation#137](https://github.com/gohugo-ananke/documentation/issues/137)
+
+## [2.27.0](https://github.com/gohugo-ananke/ananke/compare/v2.26.0...v2.27.0) (2026-12-26)
+
+### Feat
+
+* **footer:** add a menu, a text, and a hook to the footer ([#1200](https://github.com/gohugo-ananke/ananke/issues/1200)) ([36b8811](https://github.com/gohugo-ananke/ananke/commit/36b881135ad229d461e65eb917666150a0cda6cd)), closes [#349](https://github.com/gohugo-ananke/ananke/issues/349)
+* **header:** show a credit for the header image ([#1201](https://github.com/gohugo-ananke/ananke/issues/1201)) ([fe22768](https://github.com/gohugo-ananke/ananke/commit/fe2276860747eeaa02fd33f6aa0e9b84c075e4ae)), closes [#406](https://github.com/gohugo-ananke/ananke/issues/406)
+* **layouts:** add a setting to show the title only on the header image ([#1198](https://github.com/gohugo-ananke/ananke/issues/1198)) ([e2ce8e0](https://github.com/gohugo-ananke/ananke/commit/e2ce8e092a993d4e0fd555e53af989342eb26014)), references [#584](https://github.com/gohugo-ananke/ananke/issues/584)
+
+### Fix
+
+* **header:** make the language switcher label readable ([#1202](https://github.com/gohugo-ananke/ananke/issues/1202)) ([9076000](https://github.com/gohugo-ananke/ananke/commit/90760002353fa8675cc7697d4c6022f3ee84701e))
+* **styles:** add more space between the social icons ([#1203](https://github.com/gohugo-ananke/ananke/issues/1203)) ([8a9c976](https://github.com/gohugo-ananke/ananke/commit/8a9c976bcdc1e7f29966082f5d76654b2a0d30ea)), closes [#1197](https://github.com/gohugo-ananke/ananke/issues/1197)
+
+### Chore
+
+* **posthaste:** add Bluesky and move the posted log ([#1195](https://github.com/gohugo-ananke/ananke/issues/1195)) ([87b7187](https://github.com/gohugo-ananke/ananke/commit/87b7187eac6fda0c6a120c3fc213b2c90ac94e63))
+* **posthaste:** add Discord to the default networks ([#1196](https://github.com/gohugo-ananke/ananke/issues/1196)) ([78ac44f](https://github.com/gohugo-ananke/ananke/commit/78ac44f7de67566299e58f672ec4af112585954e))
+* **vscode:** add the deployments repository to the workspace ([#1199](https://github.com/gohugo-ananke/ananke/issues/1199)) ([615d71b](https://github.com/gohugo-ananke/ananke/commit/615d71bf53809be17681a402ff1de4334e1423f4))
+
+## [2.26.0](https://github.com/gohugo-ananke/ananke/compare/v2.25.0...v2.26.0) (2026-12-26)
+
+### Feat
+
+* **layouts:** show the modification date on single pages ([#1189](https://github.com/gohugo-ananke/ananke/issues/1189)) ([89b3d02](https://github.com/gohugo-ananke/ananke/commit/89b3d0247c959941de4b7cb4e4a0b112a17766a1)), closes [#247](https://github.com/gohugo-ananke/ananke/issues/247)
+
+### Fix
+
+* **layouts:** hide the dash at the start of a wrapped date line ([#1190](https://github.com/gohugo-ananke/ananke/issues/1190)) ([8ec8693](https://github.com/gohugo-ananke/ananke/commit/8ec8693055d21625ba10b99b9d876cf7c3034991)), references [#1189](https://github.com/gohugo-ananke/ananke/issues/1189)
+
+### Build
+
+* **deps:** update dependencies ([#1187](https://github.com/gohugo-ananke/ananke/issues/1187)) ([ca12689](https://github.com/gohugo-ananke/ananke/commit/ca12689924f4e19bbe7a00bb8254eb997dbf6e7a))
+* **deps:** update dependencies ([#1192](https://github.com/gohugo-ananke/ananke/issues/1192)) ([c5a2fc1](https://github.com/gohugo-ananke/ananke/commit/c5a2fc1721eb79021f498b09c3dc9ed5e8cefa2b)), references [#1187](https://github.com/gohugo-ananke/ananke/issues/1187)
+
+### Chore
+
+* **posthaste:** complete project setup ([#1186](https://github.com/gohugo-ananke/ananke/issues/1186)) ([807203b](https://github.com/gohugo-ananke/ananke/commit/807203b567a210924ea42366c315014bd3edb010))
+* **release:** run the checks before a release ([#1191](https://github.com/gohugo-ananke/ananke/issues/1191)) ([8af45bf](https://github.com/gohugo-ananke/ananke/commit/8af45bfe452e6651853aa5c1788b87956e8da40f)), closes [#1022](https://github.com/gohugo-ananke/ananke/issues/1022)
+
+### Ci
+
+* **release:** build the starter templates after a stable release ([#1185](https://github.com/gohugo-ananke/ananke/issues/1185)) ([6cd5d39](https://github.com/gohugo-ananke/ananke/commit/6cd5d39d663a9ed1685002904f0cfa4463dbe24f))
+
 ## [2.25.0](https://github.com/gohugo-ananke/ananke/compare/v2.24.1...v2.25.0) (2026-12-22)
 
 ### Feat

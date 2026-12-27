@@ -149,6 +149,9 @@ home = ["HTML", "RSS", "JSON"]
 
 [params.ananke.header]
    navigation = [["logo"], ["menu", "social", "search"]]
+[params.ananke.pages]
+   show_lastmod = false
+   show_title_below_image = true
 
 ############################## scripts ##############################
 # JS scripts

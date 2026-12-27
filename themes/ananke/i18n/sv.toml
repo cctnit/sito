@@ -45,3 +45,24 @@ other = "Meny"
 
 [translations]
 other = "Översättningar"
+
+[updated]
+other = "Uppdaterad"
+
+[calloutNote]
+other = "Obs"
+
+[calloutTip]
+other = "Tips"
+
+[calloutImportant]
+other = "Viktigt"
+
+[calloutWarning]
+other = "Varning"
+
+[calloutCaution]
+other = "Försiktighet"
+
+[calloutDanger]
+other = "Fara"

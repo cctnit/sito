@@ -337,7 +337,7 @@ The base visual language favours crisp rectangular layout with occasional soft c
 
 ### Site header
 
-The site header has two states. With a featured image, the header becomes a cover image with a dimming overlay and white text. Without a featured image, it becomes a solid structural band using `background_color_class` or `bg-black`. Header title defaults to `f2 f-subheadline-l fw2` and supporting text defaults to lightweight responsive copy. `header_text_color` replaces the colour of both. Its site value applies only to headers without an image, because a colour that suits a light band is often unreadable on the dimmed image.
+The site header has two states. With a featured image, the header becomes a cover image with a dimming overlay and white text. Without a featured image, it becomes a solid structural band using `background_color_class` or `bg-black`. Header title defaults to `f2 f-subheadline-l fw2` and supporting text defaults to lightweight responsive copy. `header_text_color` replaces the colour of both. Its site value applies only to headers without an image, because a colour that suits a light band is often unreadable on the dimmed image. A header image can have a small credit (`f7`) at its bottom edge, on the side where a line of text ends.
 
 ### Navigation
 
@@ -345,11 +345,11 @@ Navigation contains the home link or logo, optional i18n links, main menu items,
 
 ### Footer
 
-The footer mirrors the structural background class, contains copyright text, and repeats social follow links. Footer text should remain subdued (`white-70`) to keep it secondary to page content.
+The footer mirrors the structural background class, contains copyright text, and repeats social follow links. Below them, it can show the `footer` menu, a short text, and the output of the `footer-content` hook. Footer text should remain subdued (`white-70`) to keep it secondary to page content.
 
 ### Article and page content
 
-Single posts use Athelas headlines, tracked metadata, optional sharing links, optional dates, optional reading-time/word-count metadata, the article body, tags, comments, and an optional aside. The article body should keep `lh-copy`, `nested-copy-line-height`, and `nested-links` so prose remains readable and linked content inherits consistent styling.
+Single posts use Athelas headlines, tracked metadata, optional sharing links, optional dates, optional reading-time/word-count metadata (`ananke-post-meta`, a wrapping row with dashes between the items), the article body, tags, comments, and an optional aside. The article body should keep `lh-copy`, `nested-copy-line-height`, and `nested-links` so prose remains readable and linked content inherits consistent styling.
 
 Plain pages use a simpler centered article with `cf pv5 ph3 ph4-ns mw7` and `f4` copy.
 
@@ -372,6 +372,10 @@ Social links use inline SVG icons at `32px` by `32px`, inheriting `currentColor`
 ### Code blocks
 
 Preformatted blocks are dark (`#222222`) with light text (`#DDDDDD`), horizontal scrolling, `1.5em` padding, and a line height of `2`. Preserve overflow behavior so long code lines remain accessible.
+
+### Callouts
+
+A callout highlights a note, tip, important point, warning, caution, or danger in the content. Authors write it with the `callout` shortcode or as a Markdown alert (`> [!NOTE]`). It has an accent border at the start of the line and a 10% tint of the same colour as its background. Text and icon keep the colour of the page, so callouts work on light and dark backgrounds. Each type has its own icon and name, because colour must not be the only sign. Set `--ananke-callout-accent` to change a colour.
 
 ## Do's and don'ts
 

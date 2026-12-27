@@ -45,3 +45,24 @@ other = "選單"
 
 [translations]
 other = "翻譯"
+
+[updated]
+other = "更新於"
+
+[calloutNote]
+other = "注意"
+
+[calloutTip]
+other = "提示"
+
+[calloutImportant]
+other = "重要"
+
+[calloutWarning]
+other = "警告"
+
+[calloutCaution]
+other = "小心"
+
+[calloutDanger]
+other = "危險"

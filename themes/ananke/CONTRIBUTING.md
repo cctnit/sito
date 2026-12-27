@@ -9,6 +9,11 @@ Thanks for helping improve Ananke. This document describes the current contribut
 * [Branch strategy](#branch-strategy)
   * [Long-lived branches](#long-lived-branches)
   * [Branch naming](#branch-naming)
+* [Translations](#translations)
+  * [Improve or complete a language](#improve-or-complete-a-language)
+  * [Translate in the browser](#translate-in-the-browser)
+  * [Add a language](#add-a-language)
+  * [Translation branches](#translation-branches)
 * [Tests](#tests)
 * [Pull request workflow](#pull-request-workflow)
 * [Circumventing git hooks](#circumventing-git-hooks)
@@ -23,7 +28,7 @@ Thanks for helping improve Ananke. This document describes the current contribut
 * Suggest enhancements
 * Improve documentation
 * Improve templates, styles, or assets
-* Improve translations in `i18n/*.toml`
+* Improve or add [translations](#translations)
 
 ## Release process
 
@@ -32,13 +37,13 @@ The project follows a structured release workflow based on conventional commits,
 For details, see [Branch Strategy](#branch-strategy). A stable release takes two commands on `main`:
 
 1. `npm run promote` pushes `development` to `main` as a fast-forward. It stops if the CI checks of the `development` head are missing, still running, or failed, or if a fast-forward is not possible. Use `npm run promote -- --dry-run` to see what it would do. An open promotion pull request from `development` to `main` is marked as merged automatically.
-2. `npm run release` creates the release. After a stable release, it runs `npm run promote -- --sync-development`, which pushes the release commit to `development` as a fast-forward. This push needs a role that can bypass the rules of `development`, because the new commit has no CI result yet.
+2. `npm run release` creates the release. First, it runs `npm run release:check`: linting, the quickstart and feature tests, the coverage gate, and a full build of the test site with HTML and link checks. If a check fails, the release stops before it changes a file or creates a commit or tag. Pre-releases with `npm run release:pre` run the same checks. These checks need `yamllint` and `lychee`; see [the test guide](tests/README.md). After a stable release, it runs `npm run promote -- --sync-development`, which pushes the release commit to `development` as a fast-forward. This push needs a role that can bypass the rules of `development`, because the new commit has no CI result yet.
 
 Do not use GitHub's "Rebase and merge" for promotions. It creates new commits on `main`, and `development` then needs a force-push to match `main` again.
 
 Publish a stable theme release from `main` before publishing the matching documentation. The documentation production build resolves the latest stable theme without changing its checked-in dependency files; preview builds can select an unreleased ref. Follow the [release and publication order](https://gohugo-ananke.github.io/documentation/help/development/#release-and-publication-order), and confirm the resolved theme version in the documentation build log.
 
-When a stable release is published, the workflow `.github/workflows/template-update-dispatch.yml` starts the "Update Ananke release" workflow in `template-hugo-mod` and `template-git-submod`. It skips pre-releases. For the Hugo Module template, it first waits until `proxy.golang.org` lists the new tag (up to 40 minutes). It needs the repository secret `ANANKE_TEMPLATE_DISPATCH_TOKEN`: a fine-grained personal access token with access to only the two template repositories and the permission "Actions: read and write". Renew this token before it expires, because the workflow cannot start the template updates without it. The expiry date and the renewal steps are in [Renew the template dispatch token](.github/TEMPLATE_DISPATCH_TOKEN.md). The daily schedule in the template repositories stays as a backup. To run the dispatch again, for example after you renew the token, start the workflow manually; it uses the latest stable release.
+When a stable release is published, the workflow `.github/workflows/template-update-dispatch.yml` starts two workflows in `template-hugo-mod` and `template-git-submod`: "Update Ananke release" commits the new version, and "Hugo latest build watch" builds the site with it. The build check runs separately from the update, so it does not stop the update. If it finds a problem, it creates an issue in this repository, but the workflow run itself still passes. The dispatch skips pre-releases. For the Hugo Module template, it first waits until `proxy.golang.org` lists the new tag (up to 40 minutes). It needs the repository secret `ANANKE_TEMPLATE_DISPATCH_TOKEN`: a fine-grained personal access token with access to only the two template repositories and the permission "Actions: read and write". Renew this token before it expires, because the workflow cannot start the template updates without it. The expiry date and the renewal steps are in [Renew the template dispatch token](.github/TEMPLATE_DISPATCH_TOKEN.md). The daily schedule of the update workflow stays as a backup. To run the dispatch again, for example after you renew the token, start the workflow manually; it uses the latest stable release.
 
 ## Before you start
 
@@ -78,6 +83,7 @@ npm run prepare
 ```mermaid
 flowchart LR
  feature["feature/*, fix/*, docs/*, refactor/*"] --> development
+ translation["i18n/*-updates"] --> development
  development --> main
  main --> development
 ```
@@ -100,12 +106,84 @@ Use short-lived branches for regular work:
 * `docs/<topic>`
 * `chore/<topic>`
 * `refactor/<topic>`
+* `i18n/<language>-updates`, only for translations; see [Translation branches](#translation-branches)
 
 After a successful rebase between those branches, push with lease:
 
 ```bash
 git push --force-with-lease
 ```
+
+## Translations
+
+The [translation status](https://gohugo-ananke.github.io/documentation/help/translations/) shows how complete each language is in the latest release. A language is finished (green) when all texts are translated and a person wrote or checked each one. You do not need to know Hugo to help: checking AI translations in your own language is as useful as writing new ones.
+
+### Improve or complete a language
+
+This example uses German, `de`. Use the name of the file in `i18n/` for your language, for example `zh-tw`.
+
+1. Fork the repository, install the dependencies with `npm install`, and create the branch from `development`:
+
+   ```bash
+   git switch -c i18n/de-updates development
+   ```
+
+2. Show the texts that need work:
+
+   ```bash
+   npm run i18n:analyse -- de
+   ```
+
+3. Add the missing translations. The script asks for each text:
+
+   ```bash
+   npm run i18n:translate -- de
+   ```
+
+   You can also edit `i18n/de.toml` yourself. Then record your changes with `npm run i18n:translate -- de --record`.
+
+4. Check the texts that no person checked. Confirm or correct each one:
+
+   ```bash
+   npm run i18n:translate -- de --review
+   ```
+
+5. Run `npm run i18n:check`, commit both changed files, and open a pull request into `development`. Use a title such as `feat(i18n): complete the German translation`. As the documentation reason, write "Translation only".
+
+The scripts record your GitHub username with each text, and the status page shows it. They read it from the Git setting `github.user` or from the GitHub CLI; you can also add `--user <username>`.
+
+**Tell us about machine translation.** If AI, DeepL, Google Translate, or a similar tool wrote the text, record it with `--record --machine`. Confirm a text with `--review` only if you know the language well and you read the text yourself.
+
+Keep placeholders such as `{{ .Title }}` unchanged.
+
+### Translate in the browser
+
+You need only a GitHub account:
+
+1. Open the file of your language in [`i18n/` on the `development` branch](https://github.com/gohugo-ananke/ananke/tree/development/i18n), and select the pencil icon. GitHub creates a fork for you.
+2. Compare the file with `en.toml`. Change texts, or copy missing blocks from `en.toml` and translate them.
+3. Open a pull request into `development`. Say if you translated the texts yourself, or if a tool such as DeepL or ChatGPT wrote them. Change only one language.
+
+The check `lint` fails until a maintainer records your translations. You do not need to do anything about it.
+
+Maintainers: read the pull request, then start the workflow [Record translations](https://github.com/gohugo-ananke/ananke/actions/workflows/record-translations.yml) with its number, and select who wrote the texts. The selected answer applies to all changed texts; the workflow ignores records in the pull request. For a pull request from a fork, the workflow creates the branch `i18n/<language>-updates` in this repository, with the translator as the author. Its summary contains the link to open the new pull request; then close the original one. If the branch already exists from an earlier run, check it and delete it first.
+
+### Add a language
+
+Follow the same steps with the slug of the new language, for example `i18n/da-updates` and `npm run i18n:translate -- da`. The script creates the files. Use the slug that sites use as the language key, in lower case. An incomplete language is welcome; it shows as red until it is complete.
+
+### Translation branches
+
+| Rule | Reason |
+| --- | --- |
+| Name the branch `i18n/<language>-updates`, for example `i18n/de-updates` or `i18n/zh-tw-updates`. | Everybody can see who works on which language. |
+| Change only `i18n/<language>.toml` and `data/ananke/localisation/<language>.json`. | Languages do not block each other, and the review needs only one person who knows the language. |
+| Create the branch from the current `development`, and delete it after the merge. Use the same name again for the next update. | Squash merges make an old branch differ from `development`. |
+| Do not change English texts or templates there. Use a `feat/` or `fix/` branch. | A new English text affects all languages. |
+
+The check "Require one language for each translation branch" enforces the name and the files. If `development` gets new English texts while you work, rebase your branch and run `npm run i18n:sync`.
+
+To add or change English texts in the templates, see the [localisation tools](scripts/localisation/README.md).
 
 ## Tests
 
@@ -124,7 +202,7 @@ Follow [the manual testing guide](tests/manual-tests.md) after relevant UI chang
 npm run lint
 ```
 
- `npm run lint` runs Biome, lockfile-lint, markdownlint, the TypeScript check, and yamllint on the whole repository. The `Theme tests` workflow runs the same command in CI.
+ `npm run lint` runs Biome, lockfile-lint, markdownlint, the TypeScript check, yamllint, and the translation check on the whole repository. The `Theme tests` workflow runs the same command in CI.
 
 1. If your change affects behaviour, validate with Hugo locally (for example `hugo` or `hugo server` in the relevant project).
 2. Open a pull request with:

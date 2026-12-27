@@ -53,3 +53,24 @@ other = "תפריט"
 
 [translations]
 other = "תרגומים"
+
+[updated]
+other = "עודכן"
+
+[calloutNote]
+other = "הערה"
+
+[calloutTip]
+other = "טיפ"
+
+[calloutImportant]
+other = "חשוב"
+
+[calloutWarning]
+other = "אזהרה"
+
+[calloutCaution]
+other = "זהירות"
+
+[calloutDanger]
+other = "סכנה"

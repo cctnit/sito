@@ -42,3 +42,24 @@ other = "मेनू"
 
 [translations]
 other = "अनुवाद"
+
+[updated]
+other = "अपडेट किया गया"
+
+[calloutNote]
+other = "नोट"
+
+[calloutTip]
+other = "सुझाव"
+
+[calloutImportant]
+other = "महत्वपूर्ण"
+
+[calloutWarning]
+other = "चेतावनी"
+
+[calloutCaution]
+other = "सावधानी"
+
+[calloutDanger]
+other = "खतरा"

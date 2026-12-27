@@ -28,15 +28,33 @@ params:
   ananke.custom_css:
     docs: "/configuration/reference/#general-options"
     tests: ["tests/fixtures/custom-css/custom-css.test.mjs"]
+  ananke.home.content_alignment:
+    docs: "/configuration/reference/#homepage"
+    tests: ["tests/fixtures/home-content/home-content.test.mjs"]
+  ananke.home.order_by:
+    docs: "/configuration/reference/#homepage"
+    tests: ["tests/fixtures/home-order/home-order.test.mjs"]
+  ananke.home.order_direction:
+    docs: "/configuration/reference/#homepage"
+    tests: ["tests/fixtures/home-order/home-order.test.mjs"]
   ananke.pages.show_date:
     docs: "/configuration/reference/#dates-section-titles-and-list-cards"
     tests: ["tests/fixtures/date-settings/date-settings.test.mjs"]
+  ananke.pages.show_lastmod:
+    docs: "/configuration/reference/#dates-section-titles-and-list-cards"
+    tests: ["tests/fixtures/lastmod/lastmod.test.mjs"]
+  ananke.pages.show_title_below_image:
+    docs: "/configuration/reference/#dates-section-titles-and-list-cards"
+    tests: ["tests/fixtures/title-below-image/title-below-image.test.mjs"]
   ananke.pages.show_section_title:
     docs: "/configuration/reference/#dates-section-titles-and-list-cards"
     tests: ["tests/fixtures/list-cards/list-cards.test.mjs"]
   ananke.pages.show_list_images:
     docs: "/configuration/reference/#dates-section-titles-and-list-cards"
     tests: ["tests/fixtures/list-cards/list-cards.test.mjs"]
+  ananke.footer.text:
+    docs: "/configuration/reference/#footer"
+    tests: ["tests/fixtures/footer/footer.test.mjs"]
   ananke.navigation.submenu_mode:
     docs: "/configuration/reference/#header-and-navigation"
     tests: ["tests/e2e/navigation-modes.spec.ts"]
@@ -78,6 +96,11 @@ params:
     tests: ["tests/e2e/navigation.spec.ts"]
 
 shortcodes:
+  callout:
+    docs: "/content/shortcodes/callout/"
+    tests:
+      - "tests/e2e/shortcodes.spec.ts"
+      - "tests/fixtures/callout/callout.test.mjs"
   edit-page:
     docs: "/content/shortcodes/edit-page/"
     tests: ["tests/e2e/shortcodes.spec.ts"]

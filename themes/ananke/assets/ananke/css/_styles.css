@@ -14,6 +14,61 @@
   padding-left: 1rem;
 }
 
+/* ------------------------------------------------------------------ *
+ * Callouts (see layouts/_partials/callout.html)
+ *
+ * The text keeps the colour of the page. The background is a light tint
+ * of the accent, so callouts work on light and dark pages. Sites change
+ * a colour with, for example,
+ * `.ananke-callout-tip { --ananke-callout-accent: teal; }`.
+ * ------------------------------------------------------------------ */
+
+.ananke-callout {
+  --ananke-callout-accent: #357edd;
+
+  background-color: color-mix(
+    in srgb,
+    var(--ananke-callout-accent) 10%,
+    transparent
+  );
+  border-inline-start: 0.25rem solid var(--ananke-callout-accent);
+}
+
+.ananke-callout-tip {
+  --ananke-callout-accent: #19a974;
+}
+
+.ananke-callout-important {
+  --ananke-callout-accent: #5e2ca5;
+}
+
+.ananke-callout-warning {
+  --ananke-callout-accent: #ffb700;
+}
+
+.ananke-callout-caution,
+.ananke-callout-danger {
+  --ananke-callout-accent: #e7040f;
+}
+
+.ananke-callout-title {
+  gap: 0.5rem;
+}
+
+.ananke-callout-content > :first-child {
+  margin-top: 0;
+}
+
+.ananke-callout-content > :last-child {
+  margin-bottom: 0;
+}
+
+/* Links in these texts keep the colour of the text on every background. */
+.ananke-footer-text a,
+.ananke-image-credit a {
+  color: inherit;
+}
+
 /* Dark-blue links meet AA contrast on the theme's light surfaces. */
 .nested-links a {
   color: #00449e;
@@ -51,6 +106,39 @@
 
 .hyphenate :where(h1, h2, h3, h4, h5, h6, code, kbd, samp) {
   hyphens: manual;
+}
+
+/* ------------------------------------------------------------------ *
+ * Dates, reading time, and word count of a post (layouts/single.html)
+ *
+ * Each item has a dash in the space before it. The row moves back by
+ * that space, so the box hides the dash of the first item on each line,
+ * wherever the line wraps.
+ * ------------------------------------------------------------------ */
+
+.ananke-post-meta {
+  --ananke-post-meta-gap: 1.5em;
+
+  /* The side margin keeps letters that extend past the edge. */
+  clip-path: inset(0 -0.25em);
+}
+
+.ananke-post-meta > * {
+  row-gap: 0.25em;
+  margin-inline-start: calc(-1 * var(--ananke-post-meta-gap));
+}
+
+.ananke-post-meta > * > * {
+  position: relative;
+  padding-inline-start: var(--ananke-post-meta-gap);
+}
+
+.ananke-post-meta > * > *::before {
+  content: "-";
+  position: absolute;
+  inset-inline-start: 0;
+  width: var(--ananke-post-meta-gap);
+  text-align: center;
 }
 
 /* ------------------------------------------------------------------ *
@@ -150,8 +238,10 @@
    menu panel as a stacked list. */
 @media not all and (min-width: 60em) {
   /* A long site title wraps instead of pushing the menu button down. */
+  /* The 1px basis moves the full-width panel to its own row, also when there is
+   * no menu button. */
   .ananke-nav-lead {
-    flex: 1 1 0%;
+    flex: 1 1 1px;
     min-width: 0;
   }
 

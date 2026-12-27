@@ -45,3 +45,24 @@ other = "Menü"
 
 [translations]
 other = "Fordítások"
+
+[updated]
+other = "Frissítve"
+
+[calloutNote]
+other = "Megjegyzés"
+
+[calloutTip]
+other = "Tipp"
+
+[calloutImportant]
+other = "Fontos"
+
+[calloutWarning]
+other = "Figyelmeztetés"
+
+[calloutCaution]
+other = "Vigyázat"
+
+[calloutDanger]
+other = "Veszély"

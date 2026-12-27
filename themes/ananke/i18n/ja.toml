@@ -53,3 +53,24 @@ other = "メニュー"
 
 [translations]
 other = "翻訳"
+
+[updated]
+other = "更新日"
+
+[calloutNote]
+other = "注記"
+
+[calloutTip]
+other = "ヒント"
+
+[calloutImportant]
+other = "重要"
+
+[calloutWarning]
+other = "警告"
+
+[calloutCaution]
+other = "注意"
+
+[calloutDanger]
+other = "危険"
