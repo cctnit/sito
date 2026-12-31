@@ -8,6 +8,9 @@ featured_image: 'images/Home.jpg'
 ---
 
 [{{< figure src="/i-nostri-viaggi/plitvice/Plitvice.jpg"  class="w-100" >}}](https://croatia.hr/it-IT/esperienze/cultura-e-patrimonio/unesco-il-parco-nazionale-laghi-di-plitvice "Plitvice di Stefan Ferrante")
+In Slovenia e Croazia alla scoperta di stupendi tesori naturali.
+
+<!--more-->
 
 
-In Slovenia e Croazia alla scoperta di [stupendi tesori naturali](https://photos.app.goo.gl/CSfpUMA5ANd5Akhc8).
+[Visita la galleria](https://photos.app.goo.gl/CSfpUMA5ANd5Akhc8).

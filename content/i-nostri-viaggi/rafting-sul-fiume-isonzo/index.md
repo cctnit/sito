@@ -8,7 +8,10 @@ summary: ""
 tags: ["avventura"]
 ---
 
-
 {{< figure src="RaftingBovec.jpg" class="fr w50" >}}
+Emozioni a non finire sul Fiume color smeraldo.
 
-Emozioni a non finire [sul Fiume color smeraldo](https://photos.app.goo.gl/5ZAAKbXfxZAYymdy7).
+<!--more-->
+
+
+[Visita la galleria](https://photos.app.goo.gl/5ZAAKbXfxZAYymdy7).
