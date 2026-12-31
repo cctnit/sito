@@ -18,7 +18,7 @@ Al programma di massima esposto sul nostro calendario, si potranno aggiungere al
 
 
 {{< figure src="/images/ACSI.png"  class="w-30 fr">}}
-Da quest'anno sarà possibile acquistare la guida ACSI in italiano a € 18,00!!
+Da quest'anno sarà possibile acquistare per il nostro tramite la guida ACSI in italiano!!
 
 
 

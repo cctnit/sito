@@ -19,6 +19,7 @@ mainSections = ["blog"]
 
 [ananke]
   custom_css = ["solid.min.css", "fontawesome.min.css", "custom.css"]
+  responsive_image_widths = [480, 960, 1440, 1920]
 
 [ananke.header]
   navigation = [["logo"], ["menu", "social", "search"]]
