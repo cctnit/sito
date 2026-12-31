@@ -5,7 +5,7 @@ draft: false
 omit_header_text: true
 featured_image: 'pranzo-e-cena-di-natale.jpg'
 summary: "Programma del Pranzo di Natale 2025"
-tags: ["comunicazioni","eventi"]
+tags: ["comunicazioni"]
 
 # <div class="h-event">
 # <h1 class="p-name">Microformats Meetup</h1>

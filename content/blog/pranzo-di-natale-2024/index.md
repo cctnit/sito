@@ -3,7 +3,7 @@ title: "Pranzo Di Natale 2024"
 date: 2024-11-24T08:13:19+01:00
 draft: false
 omit_header_text: true
-tags: ["comunicazioni", "eventi"]
+tags: ["comunicazioni"]
 summary: "Programma del Pranzo di Natale 2024"
 featured_image: 'pranzo-e-cena-di-natale.jpg'
 url: '/pranzo-di-natale-2024/'

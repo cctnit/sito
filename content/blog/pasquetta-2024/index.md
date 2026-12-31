@@ -5,7 +5,7 @@ draft: false
 omit_header_text: true
 featured_image: 'pasquetta.jpg'
 summary: "Programma Pasquetta 2024"
-tags: ["eventi"]
+tags: ["comunicazioni"]
 
 # <div class="h-event">
 # <h1 class="p-name">Microformats Meetup</h1>
