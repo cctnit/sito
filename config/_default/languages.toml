@@ -1,0 +1,5 @@
+[it]
+  direction = 'ltr'
+  label = 'Italian'
+  locale = 'it-IT'
+  weight = 1

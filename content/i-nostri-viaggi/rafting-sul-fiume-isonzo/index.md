@@ -5,7 +5,6 @@ featured_image: 'RaftingBovec.jpg'
 draft: false
 omit_header_text: true
 summary: ""
-
 tags: ["avventura"]
 ---
 

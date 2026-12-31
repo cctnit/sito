@@ -1,6 +1,54 @@
+author = "CCTN"
+favicon = "/images/favicon.ico"
+site_logo = "/images/loghino.png"
+description = "Siamo un gruppo di camperisti appassionati della vita “on the road! Organizziamo uscite nazionali ed internazionali, alla scoperta di luoghi, costumi e gastronomie locali, percorrendo strade sempre nuove ed interessanti!"
+date_format = "02/01/2006"
+# choose a background color from any on this page: http://tachyons.io/docs/themes/skins/ and preface it with "bg-"
+# colore intestazioni vecchio sito #6666a4
+background_color_class = "bg-dark-gray"
+cover_dimming_class = "bg-black-10"
+featured_image = "/images/Home.jpg"
+recent_posts_number = 3
+indirizzo_footer = "indirizzo: via Cividale 21- 33042 Buttrio (UD) - C.F. 9414372301"
+cctntags = ["uscite nazionali", "uscite internazionali", "comunicazioni", "eventi"]
+# search
+search = true
+searchSections = ["blog","eventi","i-nostri-viaggi"]
+# main section
+mainSections = ["blog"]
+
+[ananke]
+  custom_css = ["solid.min.css", "fontawesome.min.css", "custom.css"]
+
+[ananke.header]
+  navigation = [["logo"], ["menu", "social", "search"]]
+  
+[ananke.footer]
+    text = ""
+[ananke.home]
+  order_by = "date"
+  order_direction = "desc"
+[ananke.pages]
+  show_lastmod = false
+  show_title_below_image = true
+  show_list_images = true
+
 [ananke.social.follow]
   networks = ["facebook"]
 [ananke.social.facebook]
   username = "CamperClubTorreNatisone"
 [ananke.social.share]
   networks = ["facebook"]
+
+############################## scripts ##############################
+# JS scripts
+[[plugins.js]]
+  link = "js/jquery.min.js"
+[[plugins.js]]
+  link = "js/fuse.min.js"
+[[plugins.js]]
+  link = "js/mark.js"
+[[plugins.js]]
+  link = "js/search.js"
+[[plugins.js]]
+  link = "js/infiniteslidev2.js"
