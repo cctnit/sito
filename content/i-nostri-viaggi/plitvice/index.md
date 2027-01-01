@@ -7,7 +7,7 @@ tags: ["natura"]
 featured_image: 'images/Home.jpg'
 ---
 
-[{{< figure src="/i-nostri-viaggi/plitvice/Plitvice.jpg" alt="le Cascate di Plitvice di Stefan Ferrante" class="w-100" >}}](https://croatia.hr/it-IT/esperienze/cultura-e-patrimonio/unesco-il-parco-nazionale-laghi-di-plitvice "Plitvice di Stefan Ferrante")
+[{{< figure src="/i-nostri-viaggi/plitvice/Plitvice.jpg" alt="le Cascate di Plitvice" attr="Photo: Croatia.info"  attrlink="https://www.croazia.info/croazia-centrale/parco-nazionale-plitvice/" class="fr w50" >}}](https://croatia.hr/it-IT/esperienze/cultura-e-patrimonio/unesco-il-parco-nazionale-laghi-di-plitvice "Le Cascate di Plitvice")
 In Slovenia e Croazia alla scoperta di stupendi tesori naturali.
 
 <!--more-->
