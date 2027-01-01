@@ -38,7 +38,7 @@ evento:
 
 ---
 
-{{< figure src="PranzoNatale2021.jpg" title="Locandina Pranzo di Natale 2021" >}}
+{{< figure src="PranzoNatale2021.jpg" title="Locandina Pranzo di Natale 2021" alt="Locandina Pranzo di Natale 2021" >}}
 
 ## Domenica 19 dicembre 2021 dalle ore 10.30
 

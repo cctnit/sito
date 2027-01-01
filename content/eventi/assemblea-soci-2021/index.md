@@ -39,6 +39,7 @@ evento:
 ---
 
 Considerato la persistente situazione attuale, per cui a causa della pandemia denominata “Covid 19”, le relative disposizioni governative non consentono ancora di indire riunioni con più persone, i Soci del Camper Club Torre-Natisone sono quindi convocati, a mezzo collegamento “streaming”, in assemblea ordinaria in prima convocazione il giorno 12 settembre 2021 alle ore 23,30 - ed all' occorrenza in seconda convocazione il giorno lunedì 13 settembre 2021 - alle ore 18:00 per esaminare il seguente ordine del giorno:
+
 1. Relazione del Presidente del Consiglio Direttivo ed approvazione della stessa;
 2. Presentazione ed approvazione del rendiconto finanziario per l' esercizio 2020;
 3. Presentazione ed approvazione del preventivo finanziario per l' esercizio 2021;

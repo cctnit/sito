@@ -9,7 +9,7 @@ featured_image: 'pranzo-e-cena-di-natale.jpg'
 url: '/pranzo-di-natale-2024/'
 ---
 
-{{< figure src="PranzoNatale2024.jpg" title="Locandina Pranzo di Natale 2024" class="w-50 fr" >}}
+{{< figure src="PranzoNatale2024.jpg" title="Locandina Pranzo di Natale 2024" alt="Locandina Pranzo di Natale 2024" class="w-50 fr" >}}
 
 ## Domenica 15 dicembre 2024 dalle ore 12.00
 

@@ -19,7 +19,7 @@ album:
   - title: "Carnevale a Ptuj"
     album_img: "CarnevaleAPtuj.jpg"
     link: "https://photos.app.goo.gl/FY12rVeX5ZrNCd4N7"
-    alt: "Maschere tradizionali a Ptuj"  
+    alt: "Maschere tradizionali al carnevale di Ptuj in Slovenia"  
   - title: "Parco giochi, Campo Volo e Marostica"
     album_img: "CampoVolo.jpg"
     link: "https://photos.app.goo.gl/8DkEcGZhjGNPZzy8A"
@@ -35,7 +35,7 @@ album:
   - title: "Giostra della Quintana e Mercato delle Gaite"
     album_img: "Quintana.jpg"
     link: "https://photos.app.goo.gl/yRJetxnmbWtN19cK8"
-    alt: "Un momento della sfilata prima della Giostra"
+    alt: "Un momento della sfilata prima della Giostra della Quintana"
   - title: "Visita a Soncino"
     album_img: "Soncino.jpg"
     link: "https://photos.app.goo.gl/wbuYQMNnpMBxNQwi8"
@@ -43,11 +43,11 @@ album:
   - title: "Castagnata 2023"
     album_img: "Castagnata2023.jpg"
     link: "https://photos.app.goo.gl/xcnGoANj46RwGRgp6"
-    alt: "Le macchine lavorano per la castagnata"
+    alt: "Le lavatrici caldarrostaie lavorano per la castagnata"
   - title: "Mercatini di Natale 2023"
     album_img: "MercatiniNatale2023.jpg"
     link: "https://photos.app.goo.gl/eY5nwsDwvqjHjoMTA"
-    alt: "Sulla via dei mercatini di Natale"
+    alt: "Alberi innevati sulla strada verso i mercatini di Natale"
 
 ---
 

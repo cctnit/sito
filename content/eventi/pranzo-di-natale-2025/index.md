@@ -57,4 +57,4 @@ Costo del pranzo:
 
 **Adesioni entro martedì 9 dicembre tramite WhatsApp "Prenotazioni" oppure in sede il martedì dalle 18.00 alle 19.30**
 
-{{< figure src="PranzoNatale2025.jpg" title="Locandina Pranzo di Natale 2025" >}}
+{{< figure src="PranzoNatale2025.jpg" title="Locandina Pranzo di Natale 2025" alt="Locandina Pranzo di Natale 2025" >}}

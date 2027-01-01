@@ -12,27 +12,27 @@ album:
   - title: "Carnevale Ivrea"
     album_img: "CarnevaleIvrea.jpg"
     link: "https://photos.app.goo.gl/ir5UsVFJZSFRwqkZ9"
-    alt: ""
+    alt: "Un carro e partecipanti alla sfilata del Carnevale di Ivrea"
   
   - title: "Scambio culturale con Castel S. Pietro"
     album_img: "ScambioCulturale.jpg"
     link: "https://photos.app.goo.gl/8ApaivyH44omn9UBA"
-    alt: ""
+    alt: "Una rappresentanza dei soci e degli amici di Castel San Pietro"
   
   - title: "Base Tuono"
     album_img: "BaseTuono.jpg"
     link: "https://photos.app.goo.gl/4sbZ1iBR4CGavCGX6"
-    alt: ""
+    alt: "i nostri camper raggruppati alla base Tuono"
   
   - title: "Sauris"
     album_img: "Sauris.jpg"
     link: "https://photos.app.goo.gl/tRYTYcbTTgNgwY7dA"
-    alt: ""
+    alt: "Il Manifesto dell'impianto di Zip Line di Sauris "
   
   - title: "Capodanno 2020"
     album_img: "Capodanno.jpg"
     link: "https://photos.app.goo.gl/mkwyLAr3USt7krb59"
-    alt: ""
+    alt: "Un modello di camper del 1930 all'Erwin Hymer Museum di Bad Waldsee"
   
 
 ---

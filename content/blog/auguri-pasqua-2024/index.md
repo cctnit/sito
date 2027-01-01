@@ -9,5 +9,5 @@ url: '/auguri-pasqua-2024/'
 summary: "*A tutti un sincero augurio di Buona Pasqua.*"
 ---
 
-{{< figure src="AuguriPasqua2024.jpg" alt="Cartolina auguri" class="w-60 fl" >}}
+{{< figure src="AuguriPasqua2024.jpg" alt="Cartolina auguri di Pasqua" class="w-60 fl" >}}
 *A tutti un sincero augurio di Buona Pasqua.*

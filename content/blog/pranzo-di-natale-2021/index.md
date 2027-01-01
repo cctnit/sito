@@ -9,7 +9,7 @@ featured_image: 'pranzo-e-cena-di-natale.jpg'
 url: '/pranzo-di-natale-2021/'
 ---
 
-{{< figure src="PranzoNatale2021.jpg" title="Locandina Pranzo di Natale 2021" class="w-50 fr" >}}
+{{< figure src="PranzoNatale2021.jpg" title="Locandina Pranzo di Natale 2021" alt="Locandina Pranzo di Natale 2021" class="w-50 fr" >}}
 
 ## Domenica 19 dicembre 2021 dalle ore 10.30
 

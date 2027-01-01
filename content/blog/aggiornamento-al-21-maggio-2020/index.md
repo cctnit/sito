@@ -15,7 +15,7 @@ Siamo sempre reperibili tramite telefono, whatsapp o mail ai soliti recapiti.
 
 Nel frattempo, dal sito della protezione civile emerge qualche apertura verso il mondo dei camperisti:
 
-{{< figure src="RitaglioFaqCamperisti.jpg" alt="ritaglio FAQ" >}}
+{{< figure src="RitaglioFaqCamperisti.jpg" alt="ritaglio FAQ Covid-19" >}}
 tratto dalle FAQ 20/05/2020 sui camper, alla domanda: "E' possibile muoversi e dormire nel camper entro il territorio regionale ...?" risponde: "Sì ... sono sempre consentiti senza distinzione di mezzo." 
 
 Scarica le [FAQ del 20/05/2020](https://www.protezionecivile.fvg.it/sites/default/files/basic-page/attachments/2020-05/faq%2020.05.2020.pdf) dal sito della Protezione Civile regionale.

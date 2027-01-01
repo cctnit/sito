@@ -9,5 +9,5 @@ url: '/buon-natale-e-un-migliore-2021/'
 summary: "Il Camper Club Torre Natisone augura a tutti i Soci e simpatizzanti Buon Natale e **un Migliore 2021**."
 ---
 
-{{< figure src="BuonNatale2020.jpg" alt="Cartolina auguri" class="w-60 fl" >}}
+{{< figure src="BuonNatale2020.jpg" alt="Cartolina auguri di Buon Natale" class="w-60 fl" >}}
 Il Camper Club Torre Natisone augura a tutti i Soci e simpatizzanti Buon Natale e **un Migliore 2021**.

@@ -51,4 +51,4 @@ Per celebrare l'arrivo di questa compagnia furono organizzati grandi festeggiame
 Oggi l'incendio è così popolare che gli hotel e i campeggi sono al completo con mesi d'anticipo.  
 Questo spettacolo pirotecnico viene persino trasmesso in televisione.  
 
-{{< figure src="ProgrammaCarcassonne.png" title="Locandina uscita a Carcassonne" >}}
+{{< figure src="ProgrammaCarcassonne.png" title="Locandina uscita a Carcassonne" alt="Locandina uscita a Carcassonne" >}}

@@ -30,7 +30,7 @@ tags: ["comunicazioni"]
 
 ## Domenica 29 novembre 2026 dalle ore 12.00
 
-{{< figure src="PranzoNatale2026.jpg" title="Locandina Pranzo di Natale 2026" class="w-50 fr" >}}
+{{< figure src="PranzoNatale2026.jpg" title="Locandina Pranzo di Natale 2026" alt="Locandina Pranzo di Natale 2026" class="w-50 fr" >}}
 
 Ci troveremo presso l'**Agriturismo Pittuello - via S. Antonio - Talmassons**
 

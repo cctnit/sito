@@ -38,7 +38,7 @@ evento:
 
 ---
 
-{{< figure src="PranzoNatale2024.jpg" title="Locandina Pranzo di Natale 2024" >}}
+{{< figure src="PranzoNatale2024.jpg" title="Locandina Pranzo di Natale 2024" alt="Locandina Pranzo di Natale 2024" >}}
 
 ## Domenica 15 dicembre 2024 dalle ore 12.00
 

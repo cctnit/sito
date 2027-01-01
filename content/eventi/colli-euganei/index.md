@@ -38,7 +38,7 @@ evento:
 
 ---
 
-{{< figure src="CastelloCatajo.jpg" title="Particolare del Castello del Catajo" >}}
+{{< figure src="CastelloCatajo.jpg" title="Particolare del Castello del Catajo" alt="Particolare del Castello del Catajo" >}}
 
 ## da giovedì 25 a domenica 28 aprile 2024
 

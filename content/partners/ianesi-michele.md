@@ -7,4 +7,4 @@ url: '/ianesi-michele/'
 featured_image: ""
 ---
 
-{{< figure src="/partners/ianesi_michele.jpg" title="Autofficina Ianesi Michele - via Cussignacco, 78 - Pradamano - tel/fax 0432/665149" >}}
+{{< figure src="/partners/ianesi_michele.jpg" title="Autofficina Ianesi Michele - via Cussignacco, 78 - Pradamano - tel/fax 0432/665149" alt="Logo Autofficina Ianesi Michele" >}}

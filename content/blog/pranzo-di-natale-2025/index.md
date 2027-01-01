@@ -30,7 +30,7 @@ tags: ["comunicazioni"]
 
 ## Domenica 14 dicembre 2025 dalle ore 12.00
 
-{{< figure src="PranzoNatale2025.jpg" title="Locandina Pranzo di Natale 2025" class="w-50 fr" >}}
+{{< figure src="PranzoNatale2025.jpg" title="Locandina Pranzo di Natale 2025" alt="Locandina Pranzo di Natale 2025" class="w-50 fr" >}}
 
 Ci troveremo presso l'Agriturismo Driutti - via della muraglia, 16 - San Lorenzo di Manzano
 

@@ -9,5 +9,5 @@ url: '/baskin-ottobre-2025/'
 summary: "*La prossima partita.*"
 ---
 
-{{< figure src="Baskin2025.jpg" alt="Prossimo appuntamento Baskin" class="w-60 fl" >}}
+{{< figure src="Baskin2025.jpg" alt="Manifesto del prossimo appuntamento Baskin" class="w-60 fl" >}}
 *La prossima partita.*

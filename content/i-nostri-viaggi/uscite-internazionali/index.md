@@ -7,5 +7,5 @@ omit_header_text: true
 summary: ""
 ---
 
-{{< figure src="FraIMuliniAVento.jpg" class="fr w50" >}}
+{{< figure src="FraIMuliniAVento.jpg" alt="Mulini a vento in Olanda" class="fr w50" >}}
 [Uscite internazionali](/tags/uscite-internazionali/)

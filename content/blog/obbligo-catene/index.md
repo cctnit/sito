@@ -10,6 +10,6 @@ url: '/obbligo-catene/'
 ---
 
 
-{{< figure src="obbligo_catene.jpg" alt="Obbligo catene o pneumatici invernali a bordo dal 15 novembre" class="w-60" >}}
+{{< figure src="obbligo_catene.jpg" alt="Cartello stradale dell'obbligo catene o pneumatici invernali a bordo dal 15 novembre" class="w-60" >}}
 
 

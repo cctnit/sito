@@ -38,7 +38,7 @@ evento:
 
 ---
 
-{{< figure src="ProgrammaPasquetta2024.jpg" title="Locandina Pasquetta 2024" >}}
+{{< figure src="ProgrammaPasquetta2024.jpg" title="Locandina Pasquetta 2024" alt="Locandina Pasquetta 2024" >}}
 
 ## Lunedì 01 aprile 2024 dalle ore 10.30
 

@@ -9,5 +9,5 @@ url: '/buon-natale-e-felice-2026/'
 summary: "Il Camper Club Torre Natisone augura a tutti i Soci e simpatizzanti Buon Natale e **un felice 2026**"
 ---
 
-{{< figure src="BuonNatale2025.jpg" alt="Cartolina auguri" >}}
+{{< figure src="BuonNatale2025.jpg" alt="Cartolina auguri di Buon Natale" >}}
 Il Camper Club Torre Natisone augura a tutti i Soci e simpatizzanti Buon Natale e **un felice 2026**.

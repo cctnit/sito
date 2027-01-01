@@ -11,22 +11,22 @@ album:
   - title: "Mercatini di Natale 2021"
     album_img: "MercatiniNatale2021.jpg"
     link: "https://photos.app.goo.gl/7RdZfJTEPADyyLZ8A"
-    alt: "I soci ai mercatini di Natale "
+    alt: "I soci in una fantastica luminaria ai mercatini di Natale"
   
   - title: "Castagnata"
     album_img: "Castagnata.jpg"
     link: "https://photos.app.goo.gl/LwsPHDhwsZUBwuJV8"
-    alt: "Girano le castagne"
+    alt: "Le castagne girano nel cesto della lavatrice riadattato a caldarrostiera"
   
   - title: "Giro in Francia"
     album_img: "Francia.jpg"
     link: "https://photos.app.goo.gl/exx5zuA14QFuTi7A7"
-    alt: "Davanti alla Cattedrale di Metz"
+    alt: "Soci davanti alla Cattedrale di Metz in Francia"
 
   - title: "Per scappare dal caldo"
     album_img: "PerScappareDalCaldo.jpg"
     link: "https://photos.app.goo.gl/zRcE1WtyekvLkZba6"
-    alt: "Sotto le stelle ..."
+    alt: "Raduno notturn sotto le stelle, per scappare dall'afa estiva ..."
 
 ---
 

@@ -10,7 +10,7 @@ tags: ["avventura"]
 
 
 
-{{< figure src="discesaZipLine.jpg" >}}
+{{< figure src="discesaZipLine.jpg" alt="Alcuni soci coraggiosi agganciati alla zip line di Bovec" >}}
 Una fantastica discesa su una delle più eccitanti Zip Line in Europa.
 
 

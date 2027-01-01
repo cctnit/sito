@@ -38,7 +38,7 @@ evento:
 
 ---
 
-{{< figure src="ProgrammaOlanda2022.jpg" title="Locandina uscita in Olanda" >}}
+{{< figure src="ProgrammaOlanda2022.jpg" title="Locandina uscita in Olanda" alt="Locandina uscita in Olanda" >}}
 
 ## da sabato 2 a venerdì 15 aprile 2022
 

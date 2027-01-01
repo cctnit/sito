@@ -38,7 +38,7 @@ evento:
 
 ---
 
-{{< figure src="ProgrammaPasquetta2022.jpg" title="Locandina Pasquetta 2022" >}}
+{{< figure src="ProgrammaPasquetta2022.jpg" title="Locandina Pasquetta 2022" alt="Locandina Pasquetta 2022" >}}
 
 ## Lunedì 18 aprile 2022 dalle ore 10.30
 

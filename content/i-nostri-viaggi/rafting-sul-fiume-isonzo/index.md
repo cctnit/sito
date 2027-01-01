@@ -8,7 +8,7 @@ summary: ""
 tags: ["avventura"]
 ---
 
-{{< figure src="RaftingBovec.jpg" class="fr w50" >}}
+{{< figure src="RaftingBovec.jpg" alt="Soci su un'imbarcazione pronti per il rafting sul fiume Isonzo" class="fr w50" >}}
 Emozioni a non finire sul Fiume color smeraldo.
 
 <!--more-->

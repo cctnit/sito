@@ -9,7 +9,7 @@ featured_image: 'pranzo-e-cena-di-natale.jpg'
 url: '/pranzo-di-natale-2022/'
 ---
 
-{{< figure src="PranzoNatale2022.jpg" title="Locandina Pranzo di Natale 2022" class="w-50 fr" >}}
+{{< figure src="PranzoNatale2022.jpg" title="Locandina Pranzo di Natale 2022" alt="Locandina Pranzo di Natale 2022" class="w-50 fr" >}}
 
 ## Domenica 18 dicembre 2022 dalle ore 11.30
 

@@ -43,6 +43,7 @@ I Soci del Camper Club Torre-Natisone sono convocati nella sala riunioni presso 
 **Martedì  29 novembre 2022 - alle ore 18,30**  
 
 per esaminare il seguente ordine del giorno:  
+
 1. Approvazione modifiche allo Statuto.
 2. Varie ed eventuali. 
  

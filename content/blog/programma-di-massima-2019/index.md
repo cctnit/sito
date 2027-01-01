@@ -9,7 +9,7 @@ tags: ["comunicazioni"]
 url: '/programma-di-massima-2019/'
 ---
 
-{{< figure src="Programma2019.jpg" alt="Calendario Programma 2019" class="w-70 fl" >}}
+{{< figure src="Programma2019.jpg" alt="Calendario del uscite Programma 2019" class="w-70 fl" >}}
 Programma di massima per l'anno 2020.
 
 Scarica il [Calendario con il programma di massima per il 2019](Calendario2019.pdf).

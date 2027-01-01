@@ -9,7 +9,7 @@ featured_image: 'pranzo-e-cena-di-natale.jpg'
 url: '/pranzo-di-natale-2023/'
 ---
 
-{{< figure src="PranzoNatale2023.jpg" title="Locandina Pranzo di Natale 2023" class="w-50 fr" >}}
+{{< figure src="PranzoNatale2023.jpg" title="Locandina Pranzo di Natale 2023" alt="Locandina Pranzo di Natale 2023" class="w-50 fr" >}}
 
 ## Domenica 17 dicembre 2023 dalle ore 11.30
 

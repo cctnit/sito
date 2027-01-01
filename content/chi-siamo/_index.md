@@ -11,13 +11,13 @@ Il Club offre ai soci mete ed itinerari interessanti, nuove esperienze e buona c
 ## IL NOSTRO DIRETTIVO
 
 
-{{< figure src="Direttivo.jpg" title="la mente del Club" >}}
+{{< figure src="Direttivo.jpg" title="la mente del Club" alt="i componenti del direttivo del Club" >}}
 
 ## I NOSTRI SOCI
 
 
-{{< figure src="Soci1.jpg" title="il cuore e l’anima del Club" >}}
-{{< figure src="Soci2.jpg" title="i nostri Soci in relax a Bovec" >}}
+{{< figure src="Soci1.jpg" title="il cuore e l’anima del Club" alt="Un gruppo di soci del Club" >}}
+{{< figure src="Soci2.jpg" title="i nostri Soci in relax a Bovec" alt="Taviolata dei nostri Soci a Bovec" >}}
 
 
 

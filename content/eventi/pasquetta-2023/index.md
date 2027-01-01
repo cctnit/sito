@@ -38,7 +38,7 @@ evento:
 
 ---
 
-{{< figure src="ProgrammaPasquetta2023.jpg" title="Locandina Pasquetta 2023" >}}
+{{< figure src="ProgrammaPasquetta2023.jpg" title="Locandina Pasquetta 2023" alt="Locandina Pasquetta 2023" >}}
 
 ## Lunedì 10 aprile 2023 dalle ore 10.30 
 
